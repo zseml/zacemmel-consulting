@@ -137,6 +137,8 @@ app.http('contact', {
       stored.entity.EmailStatus = 'sent';
       await stored.table.updateEntity(stored.entity);
     } catch {
+      stored.entity.EmailStatus = 'failed';
+      try { await stored.table.updateEntity(stored.entity); } catch { /* preserve the original diagnostic path */ }
       context.error(`contact_notification_failed row=${stored.entity.rowKey}`);
     }
     return json(201, { ok: true });
