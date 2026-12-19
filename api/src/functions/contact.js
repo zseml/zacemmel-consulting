@@ -43,7 +43,11 @@ function rateLimited(ip) {
 
 function requiredSetting(name) {
   const value = (process.env[name] || '').trim();
-  if (!value) throw new Error(`Missing required setting: ${name}`);
+  if (!value) {
+    const error = new Error(`Missing required setting: ${name}`);
+    error.code = 'configuration_missing';
+    throw error;
+  }
   return value;
 }
 
@@ -147,6 +151,8 @@ app.http('contact', {
       try { await stored.table.updateEntity(stored.entity); } catch { /* preserve the original diagnostic path */ }
       const status = Number.isInteger(error?.statusCode) ? error.statusCode : 'unknown';
       const code = typeof error?.code === 'string' ? error.code.slice(0, 80) : 'unknown';
+      stored.entity.EmailErrorCode = `${status}:${code}`.slice(0, 120);
+      try { await stored.table.updateEntity(stored.entity); } catch { /* preserve the original diagnostic path */ }
       context.error(`contact_notification_failed row=${stored.entity.rowKey} status=${status} code=${code}`);
     }
     return json(201, { ok: true });
