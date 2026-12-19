@@ -150,7 +150,9 @@ app.http('contact', {
       stored.entity.EmailStatus = 'failed';
       try { await stored.table.updateEntity(stored.entity); } catch { /* preserve the original diagnostic path */ }
       const status = Number.isInteger(error?.statusCode) ? error.statusCode : 'unknown';
-      const code = typeof error?.code === 'string' ? error.code.slice(0, 80) : 'unknown';
+      const code = typeof error?.code === 'string'
+        ? error.code.slice(0, 80)
+        : (typeof error?.name === 'string' ? error.name.slice(0, 80) : 'unknown');
       stored.entity.EmailErrorCode = `${status}:${code}`.slice(0, 120);
       try { await stored.table.updateEntity(stored.entity); } catch { /* preserve the original diagnostic path */ }
       context.error(`contact_notification_failed row=${stored.entity.rowKey} status=${status} code=${code}`);
