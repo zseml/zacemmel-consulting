@@ -26,7 +26,7 @@ Use five core sections, approximately 350–500 words of main copy as a flexible
 
 **H1:** Helping your business reach more customers.
 
-**Body :** I'm Zac Emmel, a Sammamish-based consultant with a background in technology and product management. I start by understanding your business, then help your online presence reflect the quality of your work and reach the right customers. That may mean a better website, thoughtful marketing or dependable support — with clear costs.
+**Body :** I'm Zac Emmel, a Sammamish-based digital consultant. I help local small businesses build a stronger online presence through clear websites, practical marketing and dependable support. I listen to your goals, explain your options in plain language and recommend only what your business needs — with clear costs.
 
 **Primary CTA:** Let's talk about your business
 
