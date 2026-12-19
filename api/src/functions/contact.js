@@ -119,8 +119,8 @@ async function sendEmail(values) {
   const result = await poller.pollUntilDone();
   if (!result || result.status !== 'Succeeded') {
     const failure = new Error(`ACS email status: ${result?.status || 'unknown'}`);
-    failure.code = result?.error?.code || result?.error?.details?.code || result?.errorCode || 'send_failed';
-    failure.statusCode = result?.error?.statusCode || result?.error?.status || result?.statusCode;
+    failure.code = result?.error?.code || result?.error?.details?.code || result?.errorCode || `send_${result?.status || 'failed'}`;
+    failure.statusCode = result?.error?.statusCode || result?.error?.status || result?.statusCode || result?.status;
     throw failure;
   }
 }
