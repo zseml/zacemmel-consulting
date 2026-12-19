@@ -27,3 +27,15 @@ Zac approved publication on December 19, 2026. Azure workflow run 50530879831 co
 | Accessibility and navigation | Pass for sampled checks | Five simulated Tab presses reached the skip link, brand, Services, Approach and About. Existing contrast checks and anchor checks passed. Portrait has descriptive alt text and explicit dimensions. |
 | Image performance | Pass for asset preparation; Not Tested for field metrics | Portrait WebP is 65,032 bytes and loads at its intrinsic 800px width. Hero requests it with high fetch priority. LCP, INP and CLS remain unmeasured. |
 | Deployment | Pass with existing www issue | `https://zacemmel.com/` returns 200 and contains the new introduction, About copy, hero portrait and confirmed mailto route. CSS, portrait, favicon, robots and sitemap return 200. AGENTS.md, docs and .git return 404. `https://www.zacemmel.com/` still returns 200 without redirecting to the apex domain; setting the apex as the default custom domain in Azure remains open. |
+
+## Contact form implementation
+
+Status: implementation complete locally; deployment and end-to-end delivery are not yet verified.
+
+| Area | Status | Evidence / remaining check |
+|---|---|---|
+| Form fields and accessibility | Pass locally | Required name/email and optional business name, website URL and help fields are labeled, keyboard reachable, length-limited and wired to inline errors and a live status region. |
+| Server validation and storage | Pass by code review and local import/validation checks | `api/function_app.py` validates and normalizes fields, rejects invalid URLs and honeypot submissions, stores only after validation, and uses the requested `CONTACT_STORAGE_CONNECTION_STRING` setting. Azure table creation and a real row remain untested. |
+| Email notification | Not Tested | Uses `ACS_CONNECTION_STRING`, `CONTACT_FROM_EMAIL` and `CONTACT_TO_EMAIL` only on the server. A real ACS send and inbox receipt require Azure settings and a deployed test. |
+| Spam protection | Pass for initial proportionate controls | Hidden honeypot plus five submissions per IP per hour per Function instance. This is best effort, not a distributed abuse-control system. |
+| Deployment | Not Tested | Workflow now deploys `api/`; deployment must wait for Azure application settings to be added. |
