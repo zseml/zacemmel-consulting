@@ -139,10 +139,12 @@ app.http('contact', {
       await sendEmail(values);
       stored.entity.EmailStatus = 'sent';
       await stored.table.updateEntity(stored.entity);
-    } catch {
+    } catch (error) {
       stored.entity.EmailStatus = 'failed';
       try { await stored.table.updateEntity(stored.entity); } catch { /* preserve the original diagnostic path */ }
-      context.error(`contact_notification_failed row=${stored.entity.rowKey}`);
+      const status = Number.isInteger(error?.statusCode) ? error.statusCode : 'unknown';
+      const code = typeof error?.code === 'string' ? error.code.slice(0, 80) : 'unknown';
+      context.error(`contact_notification_failed row=${stored.entity.rowKey} status=${status} code=${code}`);
     }
     return json(201, { ok: true });
   }
