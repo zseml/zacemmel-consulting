@@ -5,7 +5,7 @@
 
 ## 1. Purpose and authority
 
-Define site-wide requirements for zacemmel.com (canonical URL: https://zacemmel.com/). Follow `01 - Business Foundations.md`, `02 - Brand and Design System.md` version 1.1 or later, and `03 - Customer Needs and Services.md`. Page specifications define page-specific copy and layout. Do not silently change approved business or brand decisions. Record conflicts and assumptions. These are initial implementation requirements, not evidence of completed testing.
+Define site-wide requirements for zacemmel.com (canonical URL: https://zacemmel.com/). Follow `01 - Business Foundations.md`, `02 - Brand and Design System.md` version 1.3 or later, and `03 - Customer Needs and Services.md`. Page specifications define page-specific copy and layout. Do not silently change approved business or brand decisions. Record conflicts and assumptions. Test results belong in `QA.md`.
 
 ## 2. Objectives
 
@@ -36,7 +36,7 @@ Header: monogram and wordmark link home; Services, Approach, About, primary “L
 
 ## 5. Visual and content requirements
 
-Use the approved v1.1 design system: light Apple-inspired Premium Simplicity, Inter/system sans, ZE monogram with wordmark, Classic Blue #0071E3, 8px buttons, 12px bordered cards, white and soft gray sections. Follow all typography, spacing and accessibility tokens in that document. Customer value first, portrait later. Use original design, not copied Apple assets. No generic stock imagery presented as actual client work. Use plain language, factual claims and first-person voice. Final logo artwork and real photographs remain pending; an accessible text-based implementation of the approved lockup is acceptable for preview.
+Use the approved v1.3 design system: light Apple-inspired Premium Simplicity, Inter/system sans, ZE monogram with wordmark, Classic Blue #0071E3, 8px buttons, 12px bordered cards, white and soft gray sections. Follow all typography, spacing and accessibility tokens in that document. Customer value first, with Zac's owner-approved portrait at a supporting scale in the hero. Do not add a public production-method caption or describe the portrait as unedited photography. Use original design, not copied Apple assets. No generic stock imagery presented as actual client work. Use plain language, factual claims and first-person voice. Final logo artwork and real photographs remain pending; an accessible text-based implementation of the approved lockup is acceptable for preview.
 
 ## 6. Contact and conversion
 
@@ -63,7 +63,7 @@ Record Pass / Fail / Not Tested with evidence for each page. Do not claim a chec
 | Check | Pass condition |
 |---|---|
 | Content | Accurate, approved or explicitly reviewed copy; aligned with pillars; no unsupported claims |
-| Design | Matches v1.1 tokens, logo direction, white aesthetic and responsive layout |
+| Design | Matches v1.3 tokens, logo direction, white aesthetic and responsive layout |
 | Conversion | Primary action clear; all links and contact route actually work |
 | Accessibility | Automated and manual keyboard/contrast/semantic checks completed; findings resolved or explicitly documented |
 | SEO | Unique metadata, semantic content, crawlable links, valid applicable schema, canonical and sitemap correct |
@@ -75,4 +75,4 @@ Preview may proceed with clearly marked open items. Public launch requires real 
 
 ## 11. Open decisions
 
-Final contact destination and provider, analytics provider, privacy text, final logo assets, authentic portrait, client permissions, final copy and commercial terms. Do not fabricate or silently select paid services. No live testing has yet been performed under this specification.
+Analytics provider, privacy text if applicable, final logo assets, a genuine portrait if desired, client permissions and commercial terms remain open. The owner-approved AI-assisted portrait and `zac@zacemmel.com` email route are current implementation choices. Do not fabricate or silently select paid services. See `QA.md` for testing and deployment results.

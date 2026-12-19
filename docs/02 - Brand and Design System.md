@@ -1,6 +1,6 @@
 # Zac Emmel Consulting — Brand and Design System
 
-**Version:** 1.1  
+**Version:** 1.3  
 **Established:** December 19, 2026  
 **Revised:** December 19, 2026  
 **Status:** Approved visual direction; implementation defaults subject to validation
@@ -77,7 +77,7 @@ Start with mobile-first layouts; use flexible grids that collapse naturally, wit
 
 ## 8. Photography and imagery
 
-Customer value leads the homepage; Zac's portrait appears later in a dedicated introduction section and on the About page. Use authentic, bright, naturally lit, professionally composed photography. Prefer real local businesses, actual work and genuine people over generic stock imagery. Obtain permission for client images and case studies. Do not imply stock or generated imagery depicts actual clients. Do not invent project results.
+Customer value leads the homepage; Zac's owner-approved portrait supports the hero copy at a restrained size, beside it on desktop and below the primary action on mobile. The portrait is AI-assisted, but Zac does not want a public production-method caption. Do not describe it as an unedited photograph. Use authentic, bright, naturally lit, professionally composed photography when available. Prefer real local businesses, actual work and genuine people over generic stock imagery. Obtain permission for client images and case studies. Do not imply stock or generated imagery depicts actual clients. Do not invent project results.
 
 Use responsive images, appropriate dimensions, descriptive alt text for informative images and empty alt text for decorative images. Optimize assets for performance; avoid unnecessary imagery.
 
@@ -101,7 +101,7 @@ Evaluate each page before release and record Pass, Fail or Not Tested. Do not cl
 - Does the hierarchy clearly communicate customer value and a primary next step?
 - Are spacing, alignment, components and interactions consistent?
 - Is content authentic, accurate and aligned with Business Foundations?
-- Is personal photography positioned according to the approved direction?
+- Is Zac's portrait positioned at a supporting scale according to the approved direction?
 - Is the experience usable at mobile, tablet and desktop widths without overflow?
 - Are contrast, semantics, keyboard navigation, focus and forms accessible?
 - Are images appropriate, optimized and permitted for use?
@@ -110,11 +110,13 @@ Evaluate each page before release and record Pass, Fail or Not Tested. Do not cl
 
 ## 13. Decision record
 
-Confirmed by Zac: Apple-inspired bright aesthetic; white and soft gray backgrounds; no dramatic black sections; Inter/system sans-serif; customer value first; personal photography below the hero; minimal, understated monogram and wordmark (D), superseding stacked wordmark (A); Classic Blue accent (A); Modern Professional components (B), including 8px buttons and 12px cards with subtle borders.
+Confirmed by Zac: Apple-inspired bright aesthetic; white and soft gray backgrounds; no dramatic black sections; Inter/system sans-serif; customer value first; owner-approved portrait at a supporting scale in the hero beside copy on desktop and below the CTA on mobile, without a public production-method caption; minimal, understated monogram and wordmark (D), superseding stacked wordmark (A); Classic Blue accent (A); Modern Professional components (B), including 8px buttons and 12px cards with subtle borders.
 
-Implementation defaults introduced to make the system actionable: detailed monogram and wordmark dimensions, typography weights and line heights, border and hover colors, spacing tokens, widths, breakpoints, form styling, motion timings and accessibility/testing requirements. These are not separately approved visual decisions and may be refined based on implementation and testing. The final logo artwork, favicon, actual photography, service copy and page designs remain to be produced. No live website or accessibility testing has been performed as part of this specification.
+Implementation defaults introduced to make the system actionable: detailed monogram and wordmark dimensions, typography weights and line heights, border and hover colors, spacing tokens, widths, breakpoints, form styling, motion timings and accessibility/testing requirements. These are not separately approved visual decisions and may be refined based on implementation and testing. Final logo artwork and genuine photography remain open. Testing results belong in the repository's QA record, not in this design specification.
 
 ### Revision history
 
 - **1.0:** Initial approved visual direction and implementation defaults.
 - **1.1:** Replaced the primary stacked wordmark with the minimal, understated ZE monogram and wordmark (Option D); updated supporting logo usage, navigation and evaluation references. All other design decisions remain unchanged.
+- **1.2:** Moved Zac's owner-approved AI-assisted portrait into the homepage hero after Zac requested a stronger personal introduction. Customer value and the primary action remain first in the reading order.
+- **1.3:** Reduced the hero portrait's visual size and removed the public AI-assisted caption at Zac's request. Internal provenance remains documented.

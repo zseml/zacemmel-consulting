@@ -191,12 +191,33 @@ a:focus-visible {
 }
 
 .hero {
-  padding-block:116px 120px;
-  text-align:center
+  padding-block:104px 112px
 }
 
 .hero-inner {
-  max-width:900px
+  display:grid;
+  grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);
+  align-items:center;
+  gap:clamp(40px,5vw,72px)
+}
+
+.hero-content {
+  min-width:0
+}
+
+.hero-portrait {
+  min-width:0;
+  width:min(100%,420px);
+  justify-self:center;
+  margin:0
+}
+
+.hero-portrait img {
+  width:100%;
+  aspect-ratio:1;
+  object-fit:cover;
+  border:1px solid var(--color-border);
+  border-radius:12px
 }
 
 .eyebrow {
@@ -210,17 +231,16 @@ a:focus-visible {
 }
 
 .hero h1 {
-  max-width:850px;
-  margin:0 auto;
-  font-size:clamp(40px,5.2vw,64px);
+  margin:0;
+  font-size:clamp(40px,4.4vw,62px);
   line-height:1.1;
   letter-spacing:-.045em;
   font-weight:600
 }
 
 .hero-copy {
-  max-width:720px;
-  margin:28px auto 32px;
+  max-width:620px;
+  margin:24px 0 28px;
   color:#48484c;
   font-size:clamp(17px,1.45vw,19px);
   line-height:1.65
@@ -238,7 +258,7 @@ a:focus-visible {
   margin-bottom:40px
 }
 
-.section-heading h2,.about-copy h2,.closing h2 {
+.section-heading h2,.about-heading h2,.closing h2 {
   margin:0;
   font-size:clamp(30px,3.35vw,40px);
   line-height:1.18;
@@ -298,38 +318,24 @@ a:focus-visible {
 
 .about-grid {
   display:grid;
-  grid-template-columns:minmax(0,1.15fr) minmax(280px,.85fr);
-  align-items:center;
+  grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);
+  align-items:start;
   gap:clamp(40px,7vw,100px)
 }
 
 .about-copy {
-  max-width:690px
+  max-width:720px
 }
 
-.about-copy p:not(.eyebrow) {
-  margin:24px 0 0;
+.about-copy p {
+  margin:0 0 24px;
   font-size:18px;
   line-height:1.65;
   color:#48484c
 }
 
-.portrait-wrap {
-  max-width:440px;
-  justify-self:end
-}
-
-.portrait-wrap img {
-  aspect-ratio:1;
-  object-fit:cover;
-  border-radius:12px
-}
-
-.image-note {
-  margin:10px 0 0;
-  font-size:12px;
-  color:var(--color-muted);
-  line-height:1.5
+.about-copy p:last-child {
+  margin-bottom:0
 }
 
 .closing {
@@ -404,6 +410,22 @@ a:focus-visible {
 }
 
 
+@media(max-width:1000px) {
+  .hero-inner {
+    grid-template-columns:1fr;
+    max-width:760px;
+    gap:40px
+  }
+
+  .hero-content {
+    text-align:center
+  }
+
+  .hero-copy {
+    margin:24px auto 28px
+  }
+}
+
 @media(max-width:800px) {
   :root {
   --gutter:32px
@@ -437,6 +459,7 @@ a:focus-visible {
 }
 
 .about-grid {
+  grid-template-columns:1fr;
   gap:36px
 }
 
@@ -498,7 +521,7 @@ a:focus-visible {
 }
 
 .hero {
-  padding-block:80px
+  padding-block:56px 64px
 }
 
 .hero h1 {
@@ -507,6 +530,14 @@ a:focus-visible {
 
 .hero-copy {
   margin:24px auto 28px
+}
+
+.hero-inner {
+  gap:32px
+}
+
+.hero-portrait {
+  width:min(82%,300px)
 }
 
 .section-heading {
@@ -539,13 +570,8 @@ a:focus-visible {
   grid-template-columns:1fr
 }
 
-.about-copy p:not(.eyebrow) {
+.about-copy p {
   font-size:17px
-}
-
-.portrait-wrap {
-  max-width:400px;
-  justify-self:start
 }
 
 .closing p:not(.eyebrow):not(.contact-note) {

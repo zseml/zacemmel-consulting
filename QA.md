@@ -1,6 +1,6 @@
 # Homepage release check — December 19, 2026
 
-Local preview: http://127.0.0.1:8765/ (served from `src/`).
+Published release at `49b8afd`. The table below records that deployment; the current local portrait hero draft is recorded after it.
 
 | Area | Status | Evidence / remaining check |
 |---|---|---|
@@ -15,3 +15,15 @@ Local preview: http://127.0.0.1:8765/ (served from `src/`).
 | Canonical host redirect | Fail | `https://www.zacemmel.com/` returns 200 instead of redirecting to `https://zacemmel.com/`. The page on www has an apex canonical tag. In the existing Azure Static Web App, set `zacemmel.com` as the default custom domain, then retest. |
 
 Zac approved the draft and confirmed the mailbox on December 19, 2026. Azure's default-domain setting is the remaining release follow-up; no DNS change or new resource is needed.
+
+## Portrait hero release candidate
+
+Preview: http://127.0.0.1:8765/ (served from `src/`). Zac approved publication on December 19, 2026.
+
+| Area | Status | Evidence |
+|---|---|---|
+| Content and structure | Pass | Five sections remain. Portrait appears once in the hero, after the headline and CTA in the document order. A brief first-person introduction now appears beside the portrait; the later introduction focuses on experience and ownership. Zac approved publication of the revision. |
+| Responsive layout | Pass for inspected widths | Reduced portrait draft inspected in full-page Edge screenshots at 320, 375 and 1440px; 768px rendered and checked for overflow. Document scroll widths were 305, 360, 753 and 1425px for 320, 375, 768 and 1440px viewports. Portrait is capped at 420px on desktop and uses 82% of the content width on narrow phones. |
+| Accessibility and navigation | Pass for sampled checks | Five simulated Tab presses reached the skip link, brand, Services, Approach and About. Existing contrast checks and anchor checks passed. Portrait has descriptive alt text and explicit dimensions. |
+| Image performance | Pass for asset preparation; Not Tested for field metrics | Portrait WebP is 65,032 bytes and loads at its intrinsic 800px width. Hero requests it with high fetch priority. LCP, INP and CLS remain unmeasured. |
+| Deployment | Not Tested | This revision has not been committed or published; the live site still has the earlier layout. |

@@ -1,12 +1,12 @@
 # Zac Emmel Consulting — Homepage
 
-**Version:** 1.0 (working draft)  
+**Version:** 1.3 (approved for publication)  
 **Date:** December 19, 2026  
 **URL:** https://zacemmel.com/
 
 ## 1. Page purpose and authority
 
-Create a concise homepage for local service-based business owners that communicates what Zac does, recognizes their problems, introduces four services, establishes trust and invites a conversation. Follow documents 01–04, including Brand and Design System v1.1. Five core sections are the agreed direction; copy below is a proposed first implementation draft, not final approved marketing language.
+Create a concise homepage for local service-based business owners that communicates what Zac does, recognizes their problems, introduces four services, establishes trust and invites a conversation. Follow documents 01–04, including Brand and Design System v1.3. Five core sections are the agreed direction. Zac approved this revised hero and introduction for publication on December 19, 2026.
 
 ## 2. Audience and conversion
 
@@ -20,19 +20,19 @@ Use five core sections, approximately 350–500 words of main copy as a flexible
 
 ### 01 — Hero
 
-**Purpose:** Explain the offer and audience immediately; lead with business value rather than Zac's portrait or credentials.
+**Purpose:** Explain the offer and audience immediately. The headline and primary action lead; Zac's portrait supports the personal connection.
 
 **Eyebrow:** Digital consulting for local small businesses
 
 **H1:** Helping your business reach more customers.
 
-**Body:** Your digital presence should reflect the quality of your business and help it grow. I offer professional websites, thoughtful digital marketing and reliable support, with honest recommendations and a clear understanding of what you're paying for.
+**Body :** I'm Zac Emmel, a Sammamish-based consultant with a background in technology and product management. I start by understanding your business, then help your online presence reflect the quality of your work and reach the right customers. That may mean a better website, thoughtful marketing or dependable support — with clear costs.
 
 **Primary CTA:** Let's talk about your business
 
-**Supporting line:** Based in Sammamish, Washington. Serving the Eastside.
+**Supporting line :** Serving small businesses across the Eastside.
 
-**Layout:** Centered, typography-led white hero, generous whitespace, constrained readable copy. No portrait here. Optional authentic imagery only if it materially supports the message; a strong text-only hero is acceptable for initial implementation.
+**Layout:** Bright white hero with copy beside Zac's owner-approved portrait on desktop. Keep the portrait smaller than the text area so the pitch leads. On mobile, keep the headline, body and CTA before a smaller portrait. Do not add a public production-method caption or describe the portrait as an unedited photograph. Keep generous whitespace and readable copy; do not make the image necessary to understand the offer.
 
 ### 02 — Customer pain points
 
@@ -74,13 +74,13 @@ Four pain points, in this order:
 
 **H2:** More than a website developer.
 
-**Body:** I'm Zac Emmel, a Sammamish-based consultant with extensive experience in technology, product management, AI and digital marketing technology. I take the time to understand your business, research your opportunities and recommend what makes sense for you — even if that means you don't need a new website.
+**Body :** My work draws on experience in AI and digital marketing technology. I research your opportunities and recommend what makes sense for your business — even if that means you don't need a new website.
 
 **Supporting paragraph:** Details matter. I care about getting them right, explaining the value of my work and respecting your investment. Your website and digital assets belong to you. You should stay with me because you want to, not because you have to.
 
 **Secondary links:** Get to know me (About); See how I work (Approach), once available.
 
-**Layout:** Soft gray section with authentic portrait alongside text, text-first on small screens as appropriate. If no approved photo is available, use a polished text-only layout rather than a fabricated portrait or visible placeholder. Any employer references must be factual, approved and not imply endorsement; omit Microsoft name by default pending review.
+**Layout:** Soft gray, text-led section with a clear heading and readable paragraphs. The portrait appears in the hero, so do not repeat it here. Any employer references must be factual, approved and not imply endorsement; omit Microsoft name by default pending review.
 
 ### 05 — Closing CTA
 
@@ -118,13 +118,13 @@ In addition to all site-wide checks in 04, verify:
 | Pain points | Substantial recurring website fees and unclear value explicitly appear first in pain-point section |
 | Services | Exactly four confirmed categories, customer-facing benefits, no invented pricing or guarantees |
 | Trust | Authentic personal introduction, discovery-first approach, ownership and transparent value commitments |
-| Layout | Five core sections, light design, v1.1 logo direction, responsive cards, portrait only below hero |
+| Layout | Five core sections, light design, v1.3 logo and portrait direction, responsive cards, restrained hero portrait |
 | CTA | Consistent primary action, functional destination, no broken supporting links |
 | SEO | Page-specific metadata, canonical, heading hierarchy and accurate structured data verified |
 | Evidence | No unapproved case studies, fake photos, endorsements or claims of measured results |
 
-Status: all implementation tests Not Tested until built and evaluated.
+Record current implementation and deployment test results in `QA.md`; this table defines acceptance conditions.
 
 ## 7. Items to review before public launch
 
-Confirm hero headline and all proposed copy; confirm contact route and operational business mailbox; finalize logo rendering and favicon; provide authentic portrait if desired; ensure supporting pages or valid alternative anchors exist; verify domain, HTTPS, accessibility, privacy and live functionality. Reed Elite Training is a potential future case study only after client permission; no outcomes claimed without evidence. Pricing and detailed consultation terms remain unpublished.
+Confirm any future copy changes; finalize logo artwork and favicon; replace the AI-assisted portrait with a genuine photo if desired; ensure supporting pages or valid alternative anchors exist; verify domain, HTTPS, accessibility, privacy and live functionality after each release. Reed Elite Training is a potential future case study only after client permission; no outcomes claimed without evidence. Pricing and detailed consultation terms remain unpublished.
