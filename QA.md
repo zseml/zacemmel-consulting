@@ -1,6 +1,6 @@
 # Homepage release check — December 19, 2026
 
-Published release at `49b8afd`. The table below records that deployment; the current local portrait hero draft is recorded after it.
+Published release at `49b8afd`. The table below records that deployment; the portrait hero release is recorded after it.
 
 | Area | Status | Evidence / remaining check |
 |---|---|---|
@@ -16,9 +16,9 @@ Published release at `49b8afd`. The table below records that deployment; the cur
 
 Zac approved the draft and confirmed the mailbox on December 19, 2026. Azure's default-domain setting is the remaining release follow-up; no DNS change or new resource is needed.
 
-## Portrait hero release candidate
+## Portrait hero release — `df639a5`
 
-Preview: http://127.0.0.1:8765/ (served from `src/`). Zac approved publication on December 19, 2026.
+Zac approved publication on December 19, 2026. Azure workflow run 50530879831 completed successfully.
 
 | Area | Status | Evidence |
 |---|---|---|
@@ -26,4 +26,4 @@ Preview: http://127.0.0.1:8765/ (served from `src/`). Zac approved publication o
 | Responsive layout | Pass for inspected widths | Reduced portrait draft inspected in full-page Edge screenshots at 320, 375 and 1440px; 768px rendered and checked for overflow. Document scroll widths were 305, 360, 753 and 1425px for 320, 375, 768 and 1440px viewports. Portrait is capped at 420px on desktop and uses 82% of the content width on narrow phones. |
 | Accessibility and navigation | Pass for sampled checks | Five simulated Tab presses reached the skip link, brand, Services, Approach and About. Existing contrast checks and anchor checks passed. Portrait has descriptive alt text and explicit dimensions. |
 | Image performance | Pass for asset preparation; Not Tested for field metrics | Portrait WebP is 65,032 bytes and loads at its intrinsic 800px width. Hero requests it with high fetch priority. LCP, INP and CLS remain unmeasured. |
-| Deployment | Not Tested | This revision has not been committed or published; the live site still has the earlier layout. |
+| Deployment | Pass with existing www issue | `https://zacemmel.com/` returns 200 and contains the new introduction, About copy, hero portrait and confirmed mailto route. CSS, portrait, favicon, robots and sitemap return 200. AGENTS.md, docs and .git return 404. `https://www.zacemmel.com/` still returns 200 without redirecting to the apex domain; setting the apex as the default custom domain in Azure remains open. |
