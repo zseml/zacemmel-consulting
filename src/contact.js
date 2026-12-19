@@ -2,6 +2,28 @@
   'use strict';
   const form = document.getElementById('contact-form');
   if (!form) return;
+  const dialog = document.getElementById('contact-dialog');
+  const openers = document.querySelectorAll('[data-contact-open]');
+  const closer = dialog && dialog.querySelector('[data-contact-close]');
+  let lastTrigger;
+
+  function closeDialog() {
+    if (!dialog || !dialog.open) return;
+    dialog.close();
+    if (lastTrigger) lastTrigger.focus();
+  }
+
+  openers.forEach((trigger) => trigger.addEventListener('click', (event) => {
+    if (!dialog || typeof dialog.showModal !== 'function') return;
+    event.preventDefault();
+    lastTrigger = trigger;
+    dialog.showModal();
+    form.elements.name.focus();
+  }));
+  if (closer) closer.addEventListener('click', closeDialog);
+  if (dialog) dialog.addEventListener('click', (event) => {
+    if (event.target === dialog) closeDialog();
+  });
   const status = document.getElementById('form-status');
   const submit = form.querySelector('button[type="submit"]');
   const fields = ['name', 'email', 'businessName', 'websiteUrl', 'helpWith'];
