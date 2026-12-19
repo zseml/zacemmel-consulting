@@ -9,9 +9,6 @@ from html import escape
 from urllib.parse import urlparse
 
 import azure.functions as func
-from azure.communication.email import EmailClient
-from azure.core.exceptions import ResourceExistsError
-from azure.data.tables import TableClient
 
 app = func.FunctionApp(http_auth_level=func.AuthLevel.ANONYMOUS)
 _rate_buckets = {}
@@ -86,11 +83,14 @@ def _required_setting(name):
 
 
 def _store(values, request):
+    from azure.data.tables import TableClient
+
     client = TableClient.from_connection_string(_required_setting("CONTACT_STORAGE_CONNECTION_STRING"), "ContactSubmissions")
     try:
         client.create_table()
-    except ResourceExistsError:
-        pass
+    except Exception as error:
+        if getattr(error, "status_code", None) != 409:
+            raise
     row_key = str(uuid.uuid4())
     entity = {
         "PartitionKey": "contact",
@@ -108,6 +108,8 @@ def _store(values, request):
 
 
 def _send_email(values):
+    from azure.communication.email import EmailClient
+
     email_client = EmailClient.from_connection_string(_required_setting("ACS_CONNECTION_STRING"))
     sender = _required_setting("CONTACT_FROM_EMAIL")
     recipient = _required_setting("CONTACT_TO_EMAIL")
