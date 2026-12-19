@@ -30,12 +30,12 @@ Zac approved publication on December 19, 2026. Azure workflow run 50530879831 co
 
 ## Contact form implementation
 
-Status: implementation complete locally; deployment and end-to-end delivery are not yet verified.
+Status: deployed; storage acceptance is verified, but email notification still needs Azure-side diagnosis.
 
 | Area | Status | Evidence / remaining check |
 |---|---|---|
 | Form fields and accessibility | Pass locally | Required name/email and optional business name, website URL and help fields are labeled, keyboard reachable, length-limited and wired to inline errors and a live status region. |
-| Server validation and storage | Pass by code review; deployment blocked | `api/src/functions/contact.js` validates and normalizes fields, rejects invalid URLs and honeypot submissions, stores only after validation, and uses the requested `CONTACT_STORAGE_CONNECTION_STRING` setting. Azure table creation and a real row remain untested because the current managed API is returning 404. |
-| Email notification | Not Tested | Uses `ACS_CONNECTION_STRING`, `CONTACT_FROM_EMAIL` and `CONTACT_TO_EMAIL` only on the server. A real ACS send and inbox receipt require Azure settings and a deployed test. |
+| Server validation and storage | Pass by deployed endpoint | `POST https://zacemmel.com/api/contact` returned `422` for invalid input and `201 {"ok":true}` for a controlled real submission. The function returns success only after `ContactSubmissions` storage succeeds; independently inspect the table row in Azure for operational confirmation. |
+| Email notification | Not verified | The real submission was accepted, but no matching message was found in the connected mailbox. Check the stored row's `EmailStatus`, ACS sender verification and Function logs. |
 | Spam protection | Pass for initial proportionate controls | Hidden honeypot plus five submissions per IP per hour per Function instance. This is best effort, not a distributed abuse-control system. |
-| Deployment | Fail | The workflow succeeds for commits `756e024`, `de85ea1` and `c754b18`, and the form UI loads at `https://zacemmel.com/`, but `POST https://zacemmel.com/api/contact` returns 404 on both the custom domain and the Azure Static Web Apps default hostname. No real submission was attempted and no success is claimed. The Static Web App API configuration/resource must be inspected before further deployment. |
+| Deployment | Pass | JavaScript managed API deployment commit `b1807fa` completed successfully in workflow run `50540683762`. The live route responds at `https://zacemmel.com/api/contact`; invalid input returns `422` and a controlled real submission returns `201`. |
