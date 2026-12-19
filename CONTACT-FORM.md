@@ -17,7 +17,7 @@ The homepage form posts JSON to `/api/contact`. The managed Azure Static Web App
 5. In the Storage account, confirm that the application identity/connection string can create the `ContactSubmissions` table. The Function creates the table on the first real submission.
 6. In Azure Communication Services Email, verify the sender domain and confirm that `CONTACT_FROM_EMAIL` exactly matches an allowed sender address.
 
-The repository workflow deploys the public site from `src/` and the managed API from `api/`. The Python 3.10 runtime is selected by `src/staticwebapp.config.json` for compatibility with older managed Static Web Apps resources.
+The repository workflow deploys the public site from `src/` and the managed API from `api/`. The Node.js 20 runtime is selected by `src/staticwebapp.config.json`, using the Azure Functions JavaScript v4 model.
 
 ## Verification after deployment
 
