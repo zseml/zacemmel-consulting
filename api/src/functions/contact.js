@@ -112,7 +112,10 @@ async function sendEmail(values) {
     replyTo: [{ address: values.email }],
     content: { subject: `New website inquiry from ${values.name}`, plainText: lines.join('\n'), html: lines.map((line) => line.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;')).join('<br>') }
   });
-  await poller.pollUntilDone();
+  const result = await poller.pollUntilDone();
+  if (!result || result.status !== 'Succeeded') {
+    throw new Error(`ACS email status: ${result?.status || 'unknown'}`);
+  }
 }
 
 app.http('contact', {
