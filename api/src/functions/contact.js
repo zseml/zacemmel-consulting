@@ -98,7 +98,7 @@ async function store(values) {
 }
 
 async function sendEmail(values) {
-  const client = EmailClient.fromConnectionString(requiredSetting('ACS_CONNECTION_STRING'));
+  const client = new EmailClient(requiredSetting('ACS_CONNECTION_STRING'));
   const sender = requiredSetting('CONTACT_FROM_EMAIL');
   const recipient = requiredSetting('CONTACT_TO_EMAIL');
   const lines = [
