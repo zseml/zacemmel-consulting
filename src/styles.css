@@ -364,6 +364,88 @@ a:focus-visible {
   text-underline-offset:3px
 }
 
+.contact-hero {
+  background:#f5f5f7
+}
+
+.contact-hero-inner {
+  max-width:900px
+}
+
+.contact-hero h1 {
+  max-width:760px;
+  margin:10px 0 18px;
+  font-size:clamp(42px,6vw,72px)
+}
+
+.contact-hero p:not(.eyebrow) {
+  max-width:700px;
+  margin:0;
+  color:#48484c;
+  font-size:20px;
+  line-height:1.6
+}
+
+.contact-page-grid {
+  display:grid;
+  grid-template-columns:minmax(0,1.25fr) minmax(280px,.75fr);
+  gap:64px;
+  align-items:start
+}
+
+.contact-page-grid h2 {
+  margin:0;
+  font-size:clamp(28px,4vw,42px)
+}
+
+.contact-page-copy {
+  margin:14px 0 0;
+  color:#48484c;
+  font-size:17px;
+  line-height:1.6
+}
+
+.contact-expectations {
+  padding:28px;
+  border:1px solid var(--color-border);
+  border-radius:12px;
+  background:#f5f5f7
+}
+
+.contact-expectations h2 {
+  margin-top:10px;
+  font-size:30px
+}
+
+.contact-expectations ul {
+  display:grid;
+  gap:14px;
+  margin:24px 0;
+  padding:0;
+  list-style:none
+}
+
+.contact-expectations li {
+  position:relative;
+  padding-left:24px;
+  color:#48484c;
+  line-height:1.5
+}
+
+.contact-expectations li::before {
+  position:absolute;
+  left:0;
+  color:var(--color-blue);
+  content:'✓';
+  font-weight:700
+}
+
+.contact-expectations p:last-child {
+  margin:0;
+  color:#48484c;
+  line-height:1.6
+}
+
 .contact-form {
   max-width:720px;
   margin:24px 0 0;
@@ -728,6 +810,15 @@ a:focus-visible {
 
   .contact-form {
   padding:20px
+}
+
+  .contact-page-grid {
+  grid-template-columns:1fr;
+  gap:32px
+}
+
+  .contact-hero h1 {
+  font-size:42px
 }
 
   .contact-dialog {

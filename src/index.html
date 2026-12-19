@@ -31,7 +31,7 @@
         <a href="#approach">Approach</a>
         <a href="#about">About</a>
       </nav>
-      <a class="button button-small header-cta" href="#contact" data-contact-open>Let's talk</a>
+      <a class="button button-small header-cta" href="/contact/">Let's talk</a>
     </div>
   </header>
 
@@ -42,7 +42,7 @@
           <p class="eyebrow">Digital consulting for local small businesses</p>
           <h1 id="hero-title">Helping your business reach more customers.</h1>
           <p class="hero-copy">I'm Zac Emmel, a Sammamish-based consultant with a background in technology and product management. I start by understanding your business, then help your online presence reflect the quality of your work and reach the right customers. That may mean a better website, thoughtful marketing or dependable support — with clear costs.</p>
-          <a class="button" href="#contact" data-contact-open>Let's talk about your business <span aria-hidden="true">↗</span></a>
+          <a class="button" href="/contact/">Let's talk about your business <span aria-hidden="true">↗</span></a>
           <p class="location">Serving small businesses across the Eastside.</p>
         </div>
         <figure class="hero-portrait">
@@ -98,34 +98,11 @@
     </section>
   </main>
 
-  <dialog id="contact-dialog" class="contact-dialog" aria-labelledby="contact-dialog-title">
-    <div class="contact-dialog-inner">
-      <button class="dialog-close" type="button" data-contact-close aria-label="Close contact form">×</button>
-      <p class="eyebrow">The next step</p>
-      <h2 id="contact-dialog-title">Let's talk about your business.</h2>
-      <p class="dialog-intro">Tell me a little about what you need help with. I’ll review your note and follow up by email.</p>
-      <form id="contact-form" class="contact-form" novalidate>
-        <div class="form-grid">
-          <div class="form-field"><label for="contact-name">Name <span aria-hidden="true">*</span></label><input id="contact-name" name="name" type="text" autocomplete="name" maxlength="120" required aria-describedby="name-error"><span class="field-error" id="name-error"></span></div>
-          <div class="form-field"><label for="contact-email">Email <span aria-hidden="true">*</span></label><input id="contact-email" name="email" type="email" autocomplete="email" maxlength="254" required aria-describedby="email-error"><span class="field-error" id="email-error"></span></div>
-          <div class="form-field"><label for="contact-business">Business name</label><input id="contact-business" name="businessName" type="text" autocomplete="organization" maxlength="160" aria-describedby="businessName-error"><span class="field-error" id="businessName-error"></span></div>
-          <div class="form-field"><label for="contact-website">Website URL</label><input id="contact-website" name="websiteUrl" type="url" inputmode="url" autocomplete="url" maxlength="500" placeholder="https://example.com" aria-describedby="websiteUrl-error"><span class="field-error" id="websiteUrl-error"></span></div>
-          <div class="form-field form-field-full"><label for="contact-help">What do you need help with?</label><textarea id="contact-help" name="helpWith" rows="5" maxlength="3000" aria-describedby="helpWith-error"></textarea><span class="field-error" id="helpWith-error"></span></div>
-        </div>
-        <div class="contact-trap" aria-hidden="true"><label for="contact-company-site">Leave this field empty</label><input id="contact-company-site" name="companySite" type="text" tabindex="-1" autocomplete="off"></div>
-        <p class="form-required">* Required fields</p>
-        <div id="form-status" class="form-status" role="status" aria-live="polite" tabindex="-1"></div>
-        <button class="button" type="submit">Send inquiry <span aria-hidden="true">↗</span></button>
-      </form>
-      <p class="contact-note">Prefer email? <a href="mailto:zac@zacemmel.com">zac@zacemmel.com</a></p>
-    </div>
-  </dialog>
-
   <footer class="site-footer">
     <div class="container footer-inner">
       <a class="brand" href="#top" aria-label="Zac Emmel Consulting, top of page"><span class="brand-mark" aria-hidden="true">ZE</span><span class="brand-words"><strong>Zac Emmel</strong><span>CONSULTING</span></span></a>
       <div class="footer-meta"><p>Based in Sammamish, Washington. Serving the Eastside.</p><a href="mailto:zac@zacemmel.com">zac@zacemmel.com</a></div>
-      <nav aria-label="Footer navigation"><a href="#services">Services</a><a href="#about">About</a><a href="#contact" data-contact-open>Contact</a></nav>
+      <nav aria-label="Footer navigation"><a href="#services">Services</a><a href="#about">About</a><a href="/contact/">Contact</a></nav>
     </div>
     <div class="container copyright">© <span>2026</span> Zac Emmel Consulting</div>
   </footer>
