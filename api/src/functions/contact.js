@@ -107,14 +107,14 @@ async function sendEmail(values) {
     `Business name: ${values.businessName || '(not provided)'}`,
     `Website URL: ${values.websiteUrl || '(not provided)'}`,
     '',
-    'What they need help with:',
+    'What they would like to talk about:',
     values.helpWith || '(not provided)'
   ];
   const poller = await client.beginSend({
     senderAddress: sender,
     recipients: { to: [{ address: recipient }] },
     replyTo: [{ address: values.email }],
-    content: { subject: `New website inquiry from ${values.name}`, plainText: lines.join('\n'), html: lines.map((line) => line.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;')).join('<br>') }
+    content: { subject: `New consultation request from ${values.name}`, plainText: lines.join('\n'), html: lines.map((line) => line.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;')).join('<br>') }
   });
   const result = await poller.pollUntilDone();
   if (!result || result.status !== 'Succeeded') {

@@ -719,22 +719,6 @@ a:focus-visible {
   line-height:1.6
 }
 
-.contact-direct {
-  display:flex;
-  flex-wrap:wrap;
-  gap:0 28px;
-  margin-top:16px
-}
-
-.contact-direct a {
-  display:inline-flex;
-  align-items:center;
-  min-height:44px;
-  font-weight:600;
-  text-underline-offset:4px;
-  color:var(--color-accent-hover)
-}
-
 .contact-page-grid {
   display:grid;
   grid-template-columns:minmax(0,1.25fr) minmax(280px,.75fr);
@@ -1138,7 +1122,18 @@ a:focus-visible {
 
 .header-inner {
   min-height:0;
-  gap:12px
+  gap:12px;
+  flex-wrap:wrap
+}
+
+.header-cta {
+  order:4;
+  width:100%;
+  justify-content:center
+}
+
+.site-nav {
+  order:5
 }
 
 .brand-mark {

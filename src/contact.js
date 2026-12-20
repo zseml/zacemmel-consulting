@@ -78,7 +78,7 @@
       }
       form.reset();
       status.className = 'form-status form-status-success';
-      status.textContent = 'Thanks. I received your message and will reply by email.';
+      status.innerHTML = "<strong>Thanks for reaching out!</strong><br>I've received your consultation request. I'll be in touch personally to find a time that works for you. I look forward to learning more about your business.";
       status.focus();
     } catch (error) {
       status.className = 'form-status form-status-error';

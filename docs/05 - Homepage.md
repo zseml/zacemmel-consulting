@@ -12,7 +12,7 @@ Introduce Zac, explain the benefits for small business owners and invite a conve
 
 Audience: owners in Sammamish, Issaquah, Redmond, Bellevue and surrounding Eastside communities. They may already have an agency, a website that underperforms, or no website. The first pain point must explicitly address substantial monthly website management fees with unclear value.
 
-Primary CTA: **Let's talk about your business**. Use the same destination in hero, header and why-work-with-me CTA; shorter label “Let's talk” is acceptable in navigation. Destination is Contact when functional. Secondary actions are contextual links to Services and About, not competing prominent CTAs. Follow the preview and release rules in 04 for incomplete pages.
+Primary CTA: **Request Free Consultation**. Use the same label and destination in the hero, header and why-work-with-me CTA. Destination is Contact when functional. Secondary actions are contextual links to Services and About, not competing prominent CTAs. Follow the preview and release rules in 04 for incomplete pages.
 
 ## 3. Page structure and proposed copy
 
@@ -32,7 +32,7 @@ Use the brand blue on “Your website should show it.” Keep the first sentence
 
 **Trust paragraph:** With more than 20 years of experience in technology and digital marketing at a Fortune 500 company, I bring that expertise to your business with personal attention, straightforward advice, and transparent pricing.
 
-**Primary CTA:** Let's talk about your business
+**Primary CTA:** Request Free Consultation
 
 **Local review note:** Zac requested this hero rewrite for local preview. Geography is intentionally omitted from the hero so owners outside Seattle do not read it as a service restriction. The Fortune 500 background is owner supplied; the exact draft wording remains subject to local review. This revision does not change the geographic focus maintained in Business Foundations or approve production publication.
 
