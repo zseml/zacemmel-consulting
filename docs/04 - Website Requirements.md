@@ -69,7 +69,7 @@ Target WCAG 2.2 AA, including keyboard access, visible focus, semantic landmarks
 
 ## 9. Analytics and privacy
 
-Measure meaningful actions: CTA clicks, contact starts and genuine successful submissions (or email-link clicks, not assumed leads). Zac approved Google Tag Manager container `GTM-K9X78834` for the site. Its published container includes Google Analytics destination `G-B3BPLD4FGW` and automatic detection of user-provided contact details, which Zac intentionally approved. Load the container only after a visitor opts in, explain this collection in the privacy notice, and let visitors change their choice. Do not put form message text or extra personal data in custom analytics events. Verify actual tags and events after release, and review the container when its configuration changes.
+Measure meaningful actions: CTA clicks, contact starts and genuine successful submissions (or email-link clicks, not assumed leads). Zac approved Google Tag Manager container `GTM-K9X78834` for the site. Its published container includes Google Analytics destination `G-B3BPLD4FGW` and automatic detection of user-provided contact details, which Zac intentionally approved. Zac chose to load this container directly without an in-site consent prompt. Explain the actual collection in the privacy notice. Do not put form message text or extra personal data in custom analytics events. Verify actual tags and events after release, and review the container when its configuration changes.
 
 ## 10. Release evaluation
 
