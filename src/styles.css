@@ -519,7 +519,7 @@ a:focus-visible {
 .questions p {max-width:74ch;padding-bottom:24px}
 .service-band .zac-story p + p {margin-top:20px}
 .zac-story .help-link {margin-top:12px}
-.service-band .zac-background {max-width:70ch;margin-bottom:32px}
+.service-band p.zac-background {max-width:70ch;margin-bottom:16px}
 .service-band.about-grid h2 {margin:0}
 .service-band.owner-story h2 {margin-bottom:20px}
 .about-grid.owner-story {align-items:center}
@@ -545,6 +545,10 @@ a:focus-visible {
   max-width:42ch;
   margin:0 auto 28px
 }
+
+.service-band.service-close p.contact-note {
+  margin:16px auto 0
+}
 .trust-actions {flex-wrap:wrap}
 
 @media(max-width:800px) {
@@ -558,6 +562,16 @@ a:focus-visible {
   grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);
   align-items:start;
   gap:clamp(40px,7vw,100px)
+}
+
+.about-relationship {
+  grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);
+  gap:clamp(32px,5vw,64px)
+}
+
+.about-relationship h2 {
+  max-width:14ch;
+  font-size:clamp(30px,2.8vw,34px)
 }
 
 .about-copy {
