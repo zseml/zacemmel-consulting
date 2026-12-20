@@ -66,10 +66,10 @@ function validate(body) {
     try {
       const url = new URL(values.websiteUrl);
       if (!['http:', 'https:'].includes(url.protocol) || !url.hostname || url.username || url.password) {
-        errors.websiteUrl = 'Enter a full website URL beginning with https://.';
+        errors.websiteUrl = 'Enter a website address like www.example.com or leave this blank.';
       }
     } catch {
-      errors.websiteUrl = 'Enter a full website URL beginning with https://.';
+      errors.websiteUrl = 'Enter a website address like www.example.com or leave this blank.';
     }
   }
   return { values, errors };

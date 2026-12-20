@@ -58,13 +58,18 @@
     submit.disabled = true;
     submit.setAttribute('aria-busy', 'true');
     try {
+      const inquiry = Object.fromEntries(new FormData(form).entries());
+      const address = inquiry.websiteUrl.trim();
+      inquiry.websiteUrl = /^[^\s/:@]+\.[^\s/:@]+(?:[/?#]|$)/.test(address)
+        ? 'https://' + address
+        : address;
       const response = await fetch('/api/contact', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify(Object.fromEntries(new FormData(form).entries()))
+        body: JSON.stringify(inquiry)
       });
       const data = await response.json().catch(() => ({}));
-      if (!response.ok) {
+      if (!response.ok || data.ok !== true) {
         if (data.errors) showErrors(data.errors);
         status.className = 'form-status form-status-error';
         status.textContent = data.message || 'Please check the form and try again.';
@@ -73,7 +78,7 @@
       }
       form.reset();
       status.className = 'form-status form-status-success';
-      status.textContent = 'Thanks. Your inquiry was received.';
+      status.textContent = 'Thanks. I received your message and will reply by email.';
       status.focus();
     } catch (error) {
       status.className = 'form-status form-status-error';
