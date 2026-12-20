@@ -94,3 +94,29 @@ The Lighthouse ARD audit received homepage HTML from `/.well-known/ard.json` bec
 | Pull request checks | Pass | GitHub Actions run `50664065366` completed the site validator and Azure preview deployment successfully on the final PR commit. |
 | Pull request preview response | Pass | `GET https://orange-glacier-0d38a4810-1.centralus.4.azurestaticapps.net/.well-known/ard.json` returned `404 Not Found` with Azure's 404 page, not homepage HTML. |
 | Production deployment | Pass | PR #1 merged as `c5e04cc`. GitHub Actions run `50664347179` passed the site validator and Azure deployment. The live homepage returned 200 and `https://zacemmel.com/.well-known/ard.json` returned `404 Not Found`. |
+
+## Small business positioning review, December 20, 2026
+
+Tested site revision `0ef7a1e` on `feature/owner-first-positioning` against `4b0cc82`. Local preview at `http://127.0.0.1:8773` serving only `src/`. Reviewed against documents 02, 04, 05 and 07. Results below apply to this draft.
+
+| Local check | Result | Evidence |
+|---|---|---|
+| Diff, validator and syntax | Pass | `git diff --check`, `node scripts/validate-site.mjs` (six routes) and the workflow command `find api -type f -name '*.js' -print0 \| xargs -0 -r -n1 node --check` passed under Git Bash and Node 20.20.2. Both API files and both browser scripts passed syntax checks. |
+| Layout and design | Pass | Inspected headless Edge screenshots of all five pages at 320, 375, 768 and 1440px, 900px high, scale 1. No horizontal overflow in 20 combinations or with all Services details open. White and gray sections, ZE lockup, blue actions, 8px buttons and 12px cards. Balanced hero headline and changed tablet form fields to one column. Images decoded at all widths. |
+| Keyboard, contrast and interaction | Pass | Tab reached skip link, logo, menu toggle where visible and navigation with a visible outline. Enter opened the menu and each of 11 disclosures. Checked focus on form fields, summary controls and links. Computed visible text contrast at least 4.70:1 on page backgrounds. Stronger field borders and focus outlines. Reduced motion enabled. |
+| Home `/` | Pass | Four sections, unchanged H1, personal introduction and four benefits, explicit monthly fee concern, hypothetical class example and free consultation close. Portrait 220px below CTA on phones, 280px below at tablet and beside text at desktop. Hero CTA opens Contact. Approach link reaches Services. |
+| Services `/services/` | Pass | Price order and amounts verified ($350 and $2,000 starting prices, $150/hour). Scope, outside expenses, ownership and optional support visible. Three pricing details and eight owner questions expand without overflow. Monthly costs first. |
+| About `/about/` | Pass | Motivation, Fortune 500 experience, checkout experiments, store speed and automation tied to owner decisions. Repeat help optional. No case study or unsupported outcome published. |
+| Contact `/contact/` | Pass locally | Labels and two required fields intact. Static server failure retained input, focused the error and kept the confirmation closed at all widths. Existing local demo mode separately exercised busy state, focused confirmation and keyboard dismissal. No real inquiry sent. |
+| Privacy `/privacy/` | Pass | Tracking and inquiry disclosures intact. Confirmed common header, footer, readable text and keyboard navigation. |
+| Search, links and public boundary | Pass | Unique metadata, Open Graph, canonical URLs, one H1 per indexable page, semantic HTML, image alternatives, links and single factual ProfessionalService JSON-LD reviewed. Parsed sitemap XML, five canonical URLs and robots rules. `/problems-i-solve/` remains noindex and outside sitemap. Tested legacy AI and redesign links via that route. No private files or credentials found in public root. |
+| Local performance | Pass | Unthrottled loopback with analytics blocked. Early lab LCP samples 28 to 132 ms, observed CLS 0 during initial render. No new dependencies, scripts or image assets. Existing About PNG remains 2.25 MB, a potential slow-network cost. |
+| Routing or deployment configuration change | Not Applicable | No changes to routing, workflow, API or infrastructure. |
+
+### Owner perspective
+
+Editorial walkthrough using 06, without customer testing. The headline still leads with websites. The first paragraph adds customer growth and everyday technology help. The owner can bring an unfinished project, see how Zac looks for opportunities and understand who will do the work. A weekday class and an ad leading to the wrong page illustrate initiative without claiming results. Pricing and examples take more scrolling on phones, so the fee terms stay visible above the cards and the consultation requires no service selection. Business Foundations owns the positioning, 03 owns commercial terms and 05 describes the four-section draft.
+
+### Release scope
+
+Production deployment, live HTTPS and www checks for this revision, analytics events, field performance and end-to-end inquiry delivery are **Not Tested**. The December 19 record documents prior mailbox confirmation and delivery. Retain the mailbox and owner review gates. Verify the pull request preview and required checks before merge. No production release is authorized by this review.
