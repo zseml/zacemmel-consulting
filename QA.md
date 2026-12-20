@@ -120,3 +120,12 @@ Editorial walkthrough using 06, without customer testing. The headline still lea
 ### Release scope
 
 Production deployment, live HTTPS and www checks for this revision, analytics events, field performance and end-to-end inquiry delivery are **Not Tested**. The December 19 record documents prior mailbox confirmation and delivery. Retain the mailbox and owner review gates. Verify the pull request preview and required checks before merge. No production release is authorized by this review.
+
+### Azure preview, PR #3
+
+**Pass** on [the preview](https://orange-glacier-0d38a4810-3.centralus.4.azurestaticapps.net/) for site revision `0ef7a1e` and PR head `3592b00`. [GitHub Actions run 50675278039](https://github.com/zseml/zacemmel-consulting/actions/runs/50675278039) passed validation and deployment. The close job only applies when the PR closes.
+
+- All six HTML routes, the stylesheet, both scripts, robots.txt and the sitemap returned HTTPS 200 and matched the local files after line ending normalization.
+- Edge passed at 320, 375, 768 and 1440px on each public page. Checked portrait placement, image decoding, contrast, visible keyboard focus, menu access, all 11 Services disclosures, consultation navigation, contact field access, approach link and legacy question links. No overflow. Initial lab LCP samples were 52 to 660 ms with no observed layout shift and analytics blocked.
+- An empty POST to the preview contact endpoint returned 422 with name and email errors. No valid request or notification was sent.
+- The follow-up changes only this QA record. Rechecked the diff, validator and JavaScript syntax. New visual and routing tests for this record alone are Not Applicable because the reviewed site and configuration are unchanged.
