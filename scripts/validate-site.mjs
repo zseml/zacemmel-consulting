@@ -388,6 +388,13 @@ for (const requiredPattern of [':focus-visible', 'prefers-reduced-motion', '--co
   }
 }
 
+const staticWebAppConfig = JSON.parse(await readFile(join(publicRoot, 'staticwebapp.config.json'), 'utf8'));
+if (staticWebAppConfig.navigationFallback?.exclude?.includes('/.well-known/*')) {
+  pass('well-known resources are excluded from the SPA fallback');
+} else {
+  fail('staticwebapp.config.json must exclude /.well-known/* from the SPA fallback');
+}
+
 function parseHexColor(value) {
   const match = value?.match(/^#([0-9a-f]{3}|[0-9a-f]{6})$/i);
   if (!match) {
