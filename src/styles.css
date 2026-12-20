@@ -130,6 +130,10 @@ a:focus-visible {
   margin-left:auto
 }
 
+.mobile-nav-cta {
+  display:none
+}
+
 .site-nav a,.site-footer nav a {
   color:var(--color-text);
   text-decoration:none;
@@ -1123,17 +1127,28 @@ a:focus-visible {
 .header-inner {
   min-height:0;
   gap:12px;
-  flex-wrap:wrap
+  flex-wrap:nowrap
 }
 
 .header-cta {
-  order:4;
-  width:100%;
-  justify-content:center
+  display:none
 }
 
 .site-nav {
   order:5
+}
+
+.menu-toggle {
+  margin-left:auto
+}
+
+.site-nav .mobile-nav-cta {
+  display:inline-flex;
+  margin-top:4px;
+  padding-top:8px;
+  border-top:1px solid var(--color-border);
+  color:var(--color-accent-hover);
+  font-weight:600
 }
 
 .brand-mark {
@@ -1148,11 +1163,6 @@ a:focus-visible {
 
 .brand-words span {
   font-size:8px
-}
-
-.header-cta {
-  padding:9px 14px;
-  min-height:44px
 }
 
 .site-nav {
@@ -1298,11 +1308,6 @@ a:focus-visible {
 
 .brand-words span {
   letter-spacing:.16em
-}
-
-.header-cta {
-  font-size:13px;
-  padding-inline:10px
 }
 
 .button:not(.button-small) {
