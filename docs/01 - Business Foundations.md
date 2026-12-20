@@ -1,9 +1,11 @@
 # Zac Emmel Consulting
 ## Business Foundations
 
-**Version:** 1.1
+**Version:** 1.2
 
 **Established:** December 19, 2026
+
+**Revised:** December 20, 2026
 
 ---
 
@@ -14,6 +16,21 @@ Small business owners deserve access to exceptional digital expertise from someo
 We exist to help small businesses realize their potential through thoughtful digital solutions, authentic relationships and responsible use of technology.
 
 We believe business owners should receive meaningful value for their investment, understand what they are paying for and retain ownership of what they pay to create.
+
+### Business positioning
+
+Zac Emmel Consulting helps small business owners attract the right customers, solve everyday problems and find opportunities they may have missed. An owner can start with a goal, a frustration or an unfinished idea. Zac gets to know the business, brings fresh ideas and takes responsibility for the work the owner chooses to pursue.
+
+Zac combines product management, customer research, marketing and technology with hands-on implementation. That combination matters when the best next step is unclear. The person who looks into why customers hesitate can also change the booking process and check whether it helps.
+
+Judge the value of a recommendation by what it offers the owner across four dimensions.
+
+- **A business that shines online.** People can see the quality and personality of the business and understand why they might choose it.
+- **More opportunities to grow.** The right customers can find the business and take the next step more easily.
+- **More time for the business.** Zac can take work off the owner's hands or simplify an everyday task.
+- **Confidence in the investment.** Owners understand the benefit, costs and alternatives, including what they can leave alone.
+
+These are principles for business decisions and messaging. Page copy illustrates them and remains subject to review.
 
 ### Why Zac works with small businesses
 
@@ -44,7 +61,8 @@ Our commitments:
 - Understand the history, purpose and motivations behind each business.
 - Understand the business model, customers, challenges and aspirations.
 - Conduct independent research into competitors, market positioning and existing digital presence.
-- Recommend solutions based on genuine business needs rather than predetermined services.
+- Look for overlooked opportunities in customer questions, day-to-day work and the steps people take to become customers.
+- Let the business need guide recommendations. Owners can start without choosing a service.
 
 ### 4.2 Authentic Representation
 
@@ -68,7 +86,7 @@ We prioritize solutions that address real business needs, create meaningful valu
 Our commitments:
 
 - Connect every recommendation to a business need or opportunity.
-- Prioritize improvements based on their anticipated customer and business value.
+- Explore different ways to achieve the owner’s goal. Weigh likely value against effort, risk, ongoing costs and demands on the owner’s time.
 - Measure outcomes wherever reasonably possible.
 - Distinguish measurable results from assumptions and expectations.
 - Recommend against unnecessary investments.
@@ -97,7 +115,7 @@ We take pride in our craftsmanship and hold ourselves to high professional stand
 
 Our commitments:
 
-- Deliver thoughtful, professional and reliable solutions.
+- Deliver reliable, professional work. Check the details and make sure the owner can use what we deliver.
 - Maintain rigorous and repeatable quality standards.
 - Consider usability, accessibility, performance, security and discoverability.
 - Leverage modern technology and professional expertise responsibly.
@@ -115,7 +133,7 @@ Our commitments:
 - Develop genuine professional relationships with our customers.
 - Be reliable, responsive and accountable.
 - Communicate proactively and clearly.
-- Tailor ongoing engagements to actual customer needs.
+- Build on what we have learned together as the business changes. Suggest follow-up work only when it serves a current need.
 - Respect customers' independence and their right to choose another provider.
 - Earn loyalty through service rather than dependency.
 
@@ -137,7 +155,7 @@ We seek to serve business owners who:
 
 - Care deeply about the quality of their products or services.
 - Want their digital presence to accurately reflect their business.
-- Need help attracting and converting prospective customers.
+- May want more inquiries, better-fit customers or help getting an idea off the ground.
 - Value professional expertise but do not want to manage unnecessary technical complexity.
 - Appreciate honest recommendations, personal relationships and dependable service.
 
@@ -151,15 +169,13 @@ We are personally invested in understanding and supporting the people behind eac
 
 ### 7.2 Disciplined Problem Solving
 
-We apply business discovery, independent research, product strategy, customer experience design, analytics and rigorous evaluation to identify and solve meaningful problems.
+We use product strategy to decide what to tackle first. We ask how customers make decisions, compare possible approaches and use evidence or a small experiment to check assumptions before suggesting a larger investment.
 
 ### 7.3 Professional Expertise
 
 We bring extensive experience in technology, product management, artificial intelligence, marketing technology and digital product development.
 
-We leverage modern tools and AI to improve quality, reduce unnecessary effort and deliver cost-effective solutions.
-
-Technology and professional credentials support our commitments; they do not replace them.
+We apply modern tools and AI where they can improve quality or simplify work. The owner should understand what changes for them and their customers.
 
 ## 8. Customer Engagement Philosophy
 

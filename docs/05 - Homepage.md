@@ -1,98 +1,63 @@
-# Zac Emmel Consulting — Homepage
+# Zac Emmel Consulting | Homepage
 
-**Version:** 1.7 (local draft)
-**Date:** December 19, 2026  
+**Version:** 1.9 (review draft)
+
+**Revised:** December 20, 2026
+
 **URL:** https://zacemmel.com/
 
 ## 1. Page purpose and authority
 
-Introduce Zac, explain the benefits for small business owners and invite a conversation. The combined approach and trust section replaces the separate services overview and trust section.
+Apply the positioning in `01 - Business Foundations.md` to the first visit. Use 02 for design, 03 for scope, 04 for shared site requirements, 06 for plain language and 07 for release checks. The headings and examples below describe the current review draft. The implementation in `src/index.html` holds the full proposed wording. Changes to examples do not change business commitments.
 
 ## 2. Audience and conversion
 
-Audience: owners in Sammamish, Issaquah, Redmond, Bellevue and surrounding Eastside communities. They may already have an agency, a website that underperforms, or no website. The benefits section must clearly address unnecessary monthly website management fees and the importance of knowing what they pay for.
+Speak to a busy local owner who may have a website, a costly management plan, an unfinished project or simply a question. Keep geography out of the hero. The footer states Zac’s Sammamish base without implying a service boundary.
 
-Primary CTA: **Request Free Consultation**. Use the same label and destination in the hero, header and why-work-with-me CTA. Destination is Contact when functional. Secondary actions are contextual links to Services and About, not competing prominent CTAs. Follow the preview and release rules in 04 for incomplete pages.
+Use **Request Free Consultation** in the header, hero and closing section. All three lead to `/contact/`. Owners request a time and Zac follows up personally. Keep the process link secondary.
 
-## 3. Page structure and proposed copy
+## 3. Four homepage sections
 
-Use three core sections. Header and footer are shared site components. Use white/soft gray backgrounds, generous whitespace, precise alignment and no dark sections. Do not add unapproved extra sections or invented evidence.
+### 01. Hero
 
-### 01 — Hero
+- Eyebrow “Websites, marketing and technology”.
+- Keep the H1 **You run a great business. Your website should show it.** Use classic blue for the second sentence.
+- Introduce Zac by name. Explain how he helps small businesses attract the right customers, improve websites and simplify everyday work. Pair fresh ideas and direct involvement through completion with more than 20 years in technology and digital marketing at a Fortune 500 company. Keep the employer unnamed.
+- Follow the primary action with “No pressure. No obligation.” Leave timing to the Contact page.
+- Place the owner-approved portrait beside the copy on desktop (maximum 280px) and after the action on phones (maximum 220px). Preserve the internal image guidance in 02.
 
-**Purpose:** Explain the offer and audience immediately. The headline and primary action lead; Zac's portrait supports the personal connection.
+### 02. You have enough on your plate.
 
-**Eyebrow:** Websites and marketing for small businesses
+Use one short introduction about fitting website updates, advertising decisions and new projects around customers. Combine empathy and benefits in a single soft gray section. Use four open items with decorative blue outline icons, two per row on tablet and desktop and one per row below 640px.
 
-**H1:** You run a great business. Your website should show it.
+| Draft heading | Make the value concrete |
+|---|---|
+| A business that shines online. | Show customers what sets the owner’s work apart. |
+| More opportunities to grow. | Help people find the business, call, book or request a quote. |
+| More time for your business. | Take care of overdue work or reduce duplicate data entry. |
+| Confidence in your investment. | Name the concern about paying hundreds for unclear monthly website management. State “No unnecessary monthly fees.” |
 
-Use the brand blue on “Your website should show it.” Keep the first sentence in the standard dark text.
+### 03. Understand first. Recommend second.
 
-**Body:** I'm Zac Emmel. I build websites and help small businesses get found online, attract more customers, and make the most of their marketing budget.
+Invite a goal, frustration or idea. Use a single hypothetical example of filling a weekday class to show a fresh observation, a small change to try, cost agreement and evaluation. Keep the example clearly hypothetical. Link “See how I work” to `/services/#approach`.
 
-**Trust paragraph:** With more than 20 years of experience in technology and digital marketing at a Fortune 500 company, I bring that expertise to your business with personal attention, straightforward advice, and transparent pricing.
+### 04. Let’s talk about your idea.
 
-**Primary CTA:** Request Free Consultation
+Close with the practical value of Zac’s personal advice. Invite the owner to share a goal or describe where they feel stuck. Explain that Zac will help them decide what to do first and what can wait. Follow the primary action with “Free advice. No obligation to hire me.” End with the shared footer.
 
-**Local review note:** Zac requested this hero rewrite for local preview. Geography is intentionally omitted from the hero so owners outside Seattle do not read it as a service restriction. The Fortune 500 background is owner supplied; the exact draft wording remains subject to local review. This revision does not change the geographic focus maintained in Business Foundations or approve production publication.
+## 4. Shared components and search
 
-**Portrait size:** Zac approved reducing the portrait to a maximum width of 280px on desktop and 220px on mobile. Keep it responsive within the available space and below the CTA on mobile.
+Follow 04 for header, footer, contact details, analytics and privacy. Keep the website headline while explaining the broader offer to small businesses in Sammamish and the Eastside. Use a unique title and description, consistent Open Graph fields and the canonical URL above. Keep one factual ProfessionalService entity covering websites, marketing and technology consulting. Avoid unapproved social images and claims about results.
 
-**Layout:** Bright white hero with copy beside Zac's owner-approved portrait on desktop. Keep the portrait smaller than the text area so the pitch leads. On mobile, keep the headline, body and CTA before a smaller portrait. Do not add a public production-method caption or describe the portrait as an unedited photograph. Keep generous whitespace and readable copy; do not make the image necessary to understand the offer.
-
-### 02: Customer benefits
-
-**Purpose:** Lead with concrete benefits while acknowledging the underlying concerns, especially unclear monthly fees. Zac requested this outcome-led treatment and an open layout inspired by his training website example.
-
-**H2:** What you can expect
-
-Three benefits, in this order:
-
-1. **A website you're proud of.** A professional website that reflects the quality of your work, clearly explains what you offer, and gives customers a reason to choose you.
-2. **More customers finding you.** Help more people discover your business when they're searching for the products or services you offer.
-3. **No unnecessary monthly fees.** Know exactly what you're paying for. Get help when you need it, without being locked into an expensive monthly management plan.
-
-**Layout:** Soft gray section with a centered heading and no eyebrow or introduction, then three open columns on desktop, stacking at 800px and below. No card borders or numbers. Small blue outline icons support each benefit; hide these decorative SVGs from assistive technology. Make the costs heading direct and visible. Avoid outcome guarantees or invented results.
-
-### 03. How I work
-
-Use a white section with the heading “Understand first. Recommend second.” Explain that Zac assesses the business before recommending changes. Pair this with three points covering Fortune 500 experience, direct accountability and honest costs. Mention the free first conversation.
-
-Place the primary contact button first, followed by “Learn more about my approach” linking to /services/#approach. Keep the detailed service descriptions and expandable examples on /services/.
-
-## 4. Shared header and footer
-
-Header: approved ZE monogram + Zac Emmel / CONSULTING wordmark, linked home; Home, Services, About and primary CTA when destinations exist. Mobile navigation must be accessible. Footer: approved brand, actual navigation, local service area, confirmed contact and applicable privacy link. Do not display an unverified email address, phone number, social profile or client logos.
-
-Footer contact details: Zac supplied `(425) 891-9951` for business contact. Display it as a tap-to-call link (`tel:+14258919951`) alongside `zac@zacemmel.com`. Use three clear groups: brand and brief business description, Get in touch, and Explore navigation. Keep the footer bright, with readable text and a separated copyright row. The location describes where Zac is based without restricting the audience to the Eastside.
-
-## 5. SEO configuration (proposed)
-
-- Search intent: local business owner seeking website development, improvement, management or digital marketing help.
-- Primary topic: small business website and digital marketing consulting in Sammamish/Eastside. This is a natural positioning target, not validated keyword-volume research.
-- Title: `Small Business Website & Digital Marketing | Zac Emmel Consulting`
-- Meta description: `Website development, optimization, management and digital marketing for small businesses in Sammamish and the Eastside. Honest advice and dependable support.`
-- Canonical: `https://zacemmel.com/` once host configuration is verified.
-- One clear H1; section H2s and card H3s; crawlable links; descriptive alt text for informative images.
-- Use accurate site-level business structured data as specified in 04; avoid unverified address, ratings, testimonials or performance claims. Add Open Graph metadata with a real approved image when available.
-
-## 6. Implementation acceptance criteria
-
-In addition to all site-wide checks in 04, verify:
+## 5. Acceptance criteria
 
 | Check | Pass condition |
 |---|---|
-| Clarity | Hero communicates audience, service category and tangible value without relying on imagery |
-| Customer benefits | Outcome-led open layout; unnecessary monthly website fees and clear costs explicitly addressed in the third benefit |
-| Services | Approach link opens the assessment process on Services |
-| Trust | Authentic personal introduction, discovery-first approach, ownership and transparent value commitments |
-| Layout | Three core sections, ending with the why-work-with-me CTA and then the footer; light design, v1.3 logo and portrait direction, responsive columns, restrained hero portrait |
-| CTA | Consistent primary action, functional destination, no broken supporting links |
-| SEO | Page-specific metadata, canonical, heading hierarchy and accurate structured data verified |
-| Evidence | No unapproved case studies, fake photos, endorsements or claims of measured results |
+| Clarity | A reader can identify Zac, his audience and practical help beyond websites without relying on the portrait. |
+| Benefits | Four distinct benefits include time saved, quality, growth opportunities and explicit attention to unclear monthly fees. |
+| Trust | One example connects discovery, an overlooked opportunity, transparent costs and personal follow-through. Services explains ownership and optional support. |
+| Conversion | All primary actions reach Contact, the approach link reaches the process and no service selection is required. |
+| Layout | Four sections end with the consultation invitation before the footer. Verify hierarchy, portrait order, spacing, contrast, keyboard access and reflow at all required widths. |
+| Search and evidence | Check 07, confirm no invented results or endorsements and keep future client stories internal per 04. |
 
-Record current implementation and deployment test results in `QA.md`; this table defines acceptance conditions.
-
-## 7. Items to review before public launch
-
-Confirm any future copy changes; finalize logo artwork and favicon; replace the AI-assisted portrait with a genuine photo if desired; ensure supporting pages or valid alternative anchors exist; verify domain, HTTPS, accessibility, privacy and live functionality after each release. Reed Elite Training is a potential future case study only after client permission; no outcomes claimed without evidence. Public starting prices are presented on Services. Payment terms and detailed consultation boundaries remain open.
+Record results in `QA.md`. Zac’s review of the draft is required before publication.

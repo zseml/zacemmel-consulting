@@ -1,42 +1,60 @@
-# Zac Emmel Consulting — Website Requirements
+# Zac Emmel Consulting | Website Requirements
 
-**Version:** 1.2 (working draft)
-**Date:** December 19, 2026
+**Version:** 1.4 (working draft)
+
+**Revised:** December 20, 2026
 
 ## 1. Purpose and authority
 
-Define site-wide requirements for zacemmel.com (canonical URL: https://zacemmel.com/). Follow `01 - Business Foundations.md`, `02 - Brand and Design System.md` version 1.3 or later, and `03 - Customer Needs and Services.md`. Page specifications define page-specific copy and layout. Do not silently change approved business or brand decisions. Record conflicts and assumptions. Test results belong in `QA.md`.
+Define site-wide requirements for zacemmel.com (canonical URL: https://zacemmel.com/). Follow `01 - Business Foundations.md`, `02 - Brand and Design System.md` version 1.4 or later, and `03 - Customer Needs and Services.md`. Page specifications define page-specific copy and layout. Do not silently change approved business or brand decisions. Record conflicts and assumptions. Test results belong in `QA.md`.
 
 ## 2. Objectives
 
-Help local service-based business owners recognize relevant problems, understand the four services, establish trust in Zac, and initiate a conversation. Prioritize qualified inquiries over traffic or visual novelty. Present a concise, professional, authentic personal consulting brand.
+Make it easy for a busy owner to recognize a situation, see how Zac could help and request a consultation. Use the positioning and four benefits in Business Foundations. Show how Zac can discover an opportunity, recommend a practical step, carry out the agreed work and evaluate it. Owners can bring an unfinished idea without choosing a service. Prioritize qualified inquiries and use the review questions in 06 and the search checks in 07.
 
 ## 3. Sitemap and navigation
 
-| Page | Proposed path | Purpose | Release |
-|---|---|---|---|
-| Home | `/` | Value proposition, pain points, services, trust and CTA | Initial |
-| Services | `/services/` | Introduction, assessment process, six service topics including website care, eight expandable owner questions with monthly website fees first and contact CTA | Initial supporting page |
-| About | `/about/` | Why Zac works with small businesses, relevant experience and what clients can expect | Local draft |
-| Contact | `/contact/` | Initiate a conversation | Initial supporting page |
-| Work | `/work/` | Approved client case studies | Later, when evidence and permissions exist |
-| Privacy | `/privacy/` | Accurate notice for actual data collection and processing | Before applicable collection/tracking |
+| Page | Path | Job |
+|---|---|---|
+| Home | `/` | Introduce Zac, acknowledge owner pressures, explain benefits, demonstrate the approach and invite a conversation |
+| Services | `/services/` | Explain how to start, what work can cost, examples and common questions |
+| About | `/about/` | Explain motivation, experience, accountability and the value of returning when needs change |
+| Contact | `/contact/` | Invite questions or ideas and request a free consultation |
+| Privacy | `/privacy/` | Explain current data collection, tracking and processing |
+| Work (future only) | `/work/` | Consider approved stories when evidence and permissions exist |
 
-Header: monogram and wordmark link home; Home, Services, About, primary "Request Free Consultation" CTA. On phones, place the menu button at the right edge and put the consultation link inside the expanded navigation instead of showing a separate header button. Footer: brand, relevant navigation, verified contact details and applicable privacy notice. Do not publish links to nonexistent pages or placeholder content. During homepage-only preview, use real in-page anchors for available content and omit unavailable links; restore full navigation when destinations are implemented. Use /services/#approach for the homepage approach link. Keep /problems-i-solve/ as a compatibility link to /services/#problems and preserve existing question fragments.
+Use the ZE lockup, Home, Services, About and “Request Free Consultation” in the header. Keep the menu at the right edge on phones with the consultation action inside it. Make the toggle reachable before the links it reveals. Keep `/services/#approach` as the process destination and `/problems-i-solve/` as a compatibility link to `/services/#problems`. Preserve existing fragments. Exclude the utility route from indexing and the sitemap.
 
 Footer contact details: Zac supplied `(425) 891-9951` for business contact. Display it as a tap-to-call link (`tel:+14258919951`) alongside `zac@zacemmel.com`. Use three clear groups: brand and brief business description, Get in touch, and Explore navigation. Keep the footer bright, with readable text and a separated copyright row. The location describes where Zac is based without restricting the audience to the Eastside.
+
+### Services
+
+Open with a goal or frustration and make the free starting point clear. Give the process in three steps at `#approach`. At `#pricing`, show the three approved categories from 03 section 7 with their prices, the consultation link and examples of possible work. Make agreement on scope, price and separate expenses visible before expanding anything. Explain ownership, licensing and optional support. Show how a custom project can move from an idea to an experiment or finished work.
+
+Keep six brief examples, including website care, local marketing, online shopping and time-saving tools. Keep the eight expandable questions at `#problems`, leading with substantial unclear monthly management fees. End with the free consultation invitation. Do not turn the service areas, project examples or questions into additional pricing tiers.
 
 ### About Zac page structure (draft)
 
 The page answers “Why would I trust Zac with my business?” Use the personal story in [Business Foundations](<01 - Business Foundations.md#why-zac-works-with-small-businesses>) as the source for Zac’s motivation. Write in his voice.
 
-1. **Meet Zac.** Pair a brief first-person introduction with his portrait. Open with his connection to people who run small businesses.
-2. **Why I work with small businesses.** Give the story room here. Start with the pride his friends and family take in their work. Describe the uncertainty of choosing help online and the disappointment of paying too much for unnecessary services and getting poor work. Close with what Zac finds rewarding about helping owners focus on their customers and earn a living doing what they love.
-3. **Experience I bring to your business.** Connect more than 20 years in technology and Fortune 500 digital marketing experience to everyday decisions. For example, explain how testing online checkouts helps Zac spot where customers get stuck. Keep the employer unnamed and omit unapproved metrics.
-4. **What you can expect from me.** Show how those experiences influence Zac’s advice. Give a concrete example of recommending a small fix, explaining costs and keeping what works. Link to `/services/#approach` for the full process.
+1. **Meet Zac.** Pair a brief first-person introduction with his portrait. Introduce Zac’s Sammamish base and the sort of business question he enjoys tackling.
+2. **Why I work with small businesses.** Draw on Zac’s experience helping friends who own small businesses. Describe their investment of time and the disappointment of paying for services they didn’t understand. Close with what Zac finds rewarding about helping owners focus on their customers and earn a living doing what they love.
+3. **What I bring to your business.** Connect more than 20 years in technology and Fortune 500 digital marketing experience to everyday decisions. For example, explain how testing online checkouts helps Zac spot where customers get stuck. Keep the employer unnamed and omit unapproved metrics.
+4. **A partner who gets to know your business.** Use a hypothetical example to connect marketing, customer behavior and hands-on changes. Explain how later projects can build on earlier learning, with no required retainer. Link to `/services/#approach`.
 5. **Let’s talk about your business.** Invite owners to share what they’d like to improve, even if they don’t know which service to ask for. Link to `/contact/`.
 
 Keep friends and family anonymous. Their experiences are background for Zac’s story, not client testimonials.
+
+### Future client stories
+
+“Real businesses. Real improvements.” is a possible future heading. Keep this material out of public pages and navigation until Zac and the client approve publication and the supporting evidence is checked. Reed Elite Training is a candidate only. There is no approved story or result to publish.
+
+1. Introduce the business and its objectives in the owner’s terms.
+2. Describe the challenge or opportunity and the starting situation.
+3. Explain what discovery revealed, including any assumptions that changed.
+4. Show the solution, why it was chosen and what Zac implemented.
+5. Report verified results with the source, time period, baseline where relevant and limits on attribution. Keep estimates distinct.
+6. Include authentic, approved customer feedback where available. Omit quotations without permission.
 
 ## 4. Architecture and deployment
 
@@ -44,20 +62,22 @@ Local layout refinement: use consistent container alignment on the contact page,
 
 - Lightweight semantic HTML, centralized CSS design tokens, minimal JavaScript, no application framework unless justified and approved.
 - GitHub source control and GitHub Actions deployment to Azure Static Web Apps; Cloudflare registrar/DNS. Use personal commercial accounts, not employer resources.
-- Proposed repository layout: `docs/` for source specifications, `src/` for public HTML and assets, `AGENTS.md` for coding guidance. Existing repository configuration takes precedence until inspected. If moving site files into `src/`, update Azure workflow app location accordingly; use an explicit public deployment directory or equivalent exclusion/build strategy so internal documents, credentials and repository metadata are not served. Do not assume the existing root deployment is safe for internal files.
+- The existing workflow serves only `src/` and deploys the managed functions in `api/` separately. Keep project documents, credentials, repository metadata and testing tools outside the public root.
 - Canonical host: `zacemmel.com`; configure `www` to redirect where supported and test HTTPS, redirects and canonical tags. Verify Azure domain validation and deployment rather than assuming they succeeded.
 - Keep secrets out of source control and browser code. Do not create unnecessary cloud services or paid subscriptions without approval.
 - Maintain GitHub copies of the canonical Markdown files and synchronize approved changes with project sources. Do not silently diverge the two copies.
 
 ## 5. Visual and content requirements
 
-Use the approved v1.3 design system: light Apple-inspired Premium Simplicity, Inter/system sans, ZE monogram with wordmark, Classic Blue #0071E3, 8px buttons, 12px bordered cards, white and soft gray sections. Follow all typography, spacing and accessibility tokens in that document. Customer value first, with Zac's owner-approved portrait at a supporting scale in the hero. Do not add a public production-method caption or describe the portrait as unedited photography. Use original design, not copied Apple assets. No generic stock imagery presented as actual client work. Use plain language, factual claims and first-person voice. Final logo artwork and real photographs remain pending; an accessible text-based implementation of the approved lockup is acceptable for preview.
+Retain the approved v1.3 visual decisions documented in 02 v1.4, including light Apple-inspired Premium Simplicity, Inter/system sans, ZE monogram with wordmark, Classic Blue #0071E3, 8px buttons, 12px bordered cards, white and soft gray sections. Follow all typography, spacing and accessibility tokens in that document. Customer value first, with Zac's owner-approved portrait at a supporting scale in the hero. Do not add a public production-method caption or describe the portrait as unedited photography. Use original design, not copied Apple assets. No generic stock imagery presented as actual client work. Use plain language, factual claims and first-person voice. Keep the accessible text-based lockup until a replacement is approved.
 
 ## 6. Contact and conversion
 
-Primary action: "Request Free Consultation," linking to `/contact/` from the header and primary page CTAs. Offer a free, no-obligation, 50-minute consultation where owners can ask questions and receive practical advice that is useful whether or not they hire Zac. Coordinate scheduling personally after form submission; a request does not book a meeting. The implemented contact form fields are name, email, optional business name, optional website URL and optional description of needed help. It posts to the managed Azure Static Web Apps API, which validates and stores each inquiry in Azure Table Storage before attempting notification through Azure Communication Services Email. Keep required fields minimal. Credentials remain server-side in Azure application settings. Validate inputs server-side, provide a honeypot and best-effort rate limit, accessible error/success states and a real tested delivery path. No client-side secrets or simulated successful submissions.
+Use “Request Free Consultation” to link to `/contact/` from the header and primary page actions. Welcome quick questions and offer practical advice with no obligation to hire Zac. Reserve timing details for the Contact introduction, following 03 section 5. Offer a brief 15-minute phone call or up to 50 minutes for a deeper discussion. Keep durations out of the other pages and search descriptions. Zac follows up personally to agree on a time and length. The form requests a conversation without booking a slot or asking the owner to choose a duration.
 
-For an initial preview, a clearly identified email link is acceptable only after the business address is confirmed operational. Otherwise keep preview nonpublic and mark contact not ready. Zac confirmed the first conversation is free. Explain that paid work begins after agreement on work and price. Keep phone and email in the footer rather than the contact introduction, and accept website addresses without a protocol. Do not promise a response time or scheduling availability without approval. Do not collect sensitive personal information unnecessarily.
+The implemented contact form fields are name, email, optional business name, optional website URL and optional description of needed help. It posts to the managed Azure Static Web Apps API, which validates and stores each inquiry in Azure Table Storage before attempting notification through Azure Communication Services Email. Keep required fields minimal. Credentials remain server-side in Azure application settings. Validate inputs server-side, provide a honeypot and best-effort rate limit, accessible error/success states and a real tested delivery path. No client-side secrets or simulated successful submissions.
+
+Keep phone and email in the footer. Accept website addresses without a protocol. Explain that work and pricing are agreed before paid work starts. Avoid promises about response times or availability and discourage submission of sensitive information.
 
 ## 7. Search and AI discoverability
 
@@ -78,7 +98,7 @@ Record Pass / Fail / Not Tested with evidence for each page. Do not claim a chec
 | Check | Pass condition |
 |---|---|
 | Content | Accurate, approved or explicitly reviewed copy; aligned with pillars; no unsupported claims |
-| Design | Matches v1.3 tokens, logo direction, white aesthetic and responsive layout |
+| Design | Matches 02 tokens, logo direction, white aesthetic and responsive layout |
 | Conversion | Primary action clear; all links and contact route actually work |
 | Accessibility | Automated and manual keyboard/contrast/semantic checks completed; findings resolved or explicitly documented |
 | SEO | Unique metadata, semantic content, crawlable links, valid applicable schema, canonical and sitemap correct |
@@ -86,8 +106,8 @@ Record Pass / Fail / Not Tested with evidence for each page. Do not claim a chec
 | Security/privacy | No exposed secrets or internal files; applicable notices and data handling in place |
 | Deployment | HTTPS, canonical host, navigation and contact tested on deployed site |
 
-Preview may proceed with clearly marked open items. Public launch requires real contact functionality, reviewed copy, verified links and deployment, and resolution of critical accessibility, security and privacy defects.
+Follow the mandatory gate in `AGENTS.md`. Record all applicable local checks before opening or updating a review-ready pull request. Require passing GitHub checks and preview review, Zac’s review of the draft and confirmed business mailbox operation before merging to `main`. Verify the live result after deployment.
 
 ## 11. Open decisions
 
-Payment terms, detailed project scope, further consultation boundaries and response-time commitments remain open. Public starting prices approved for the Services page are website improvements from $350, a new website from $2,000, and custom projects and consulting at $150 per hour. Specific scope and price must be agreed before paid work begins; hosting, domains, advertising spend and other third-party services are separate. Analytics provider, privacy text if applicable, final logo assets, a genuine portrait if desired and client permissions remain open. The owner-approved AI-assisted portrait and `zac@zacemmel.com` email route are current implementation choices. Do not fabricate or silently select paid services. See `QA.md` for testing and deployment results.
+See 03 section 7 for approved pricing and remaining commercial decisions. Analytics is already configured as described in section 9. Keep the current portrait, lockup and contact routes unless Zac approves changes. Client publication permissions and any future replacement artwork remain open. Record testing and deployment results in `QA.md`.

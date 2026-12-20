@@ -94,3 +94,54 @@ The Lighthouse ARD audit received homepage HTML from `/.well-known/ard.json` bec
 | Pull request checks | Pass | GitHub Actions run `50664065366` completed the site validator and Azure preview deployment successfully on the final PR commit. |
 | Pull request preview response | Pass | `GET https://orange-glacier-0d38a4810-1.centralus.4.azurestaticapps.net/.well-known/ard.json` returned `404 Not Found` with Azure's 404 page, not homepage HTML. |
 | Production deployment | Pass | PR #1 merged as `c5e04cc`. GitHub Actions run `50664347179` passed the site validator and Azure deployment. The live homepage returned 200 and `https://zacemmel.com/.well-known/ard.json` returned `404 Not Found`. |
+
+## Small business positioning review, December 20, 2026
+
+Tested site revision `0ef7a1e` on `feature/owner-first-positioning` against `4b0cc82`. Local preview at `http://127.0.0.1:8773` serving only `src/`. Reviewed against documents 02, 04, 05 and 07. Results below apply to this draft.
+
+| Local check | Result | Evidence |
+|---|---|---|
+| Diff, validator and syntax | Pass | `git diff --check`, `node scripts/validate-site.mjs` (six routes) and the workflow command `find api -type f -name '*.js' -print0 \| xargs -0 -r -n1 node --check` passed under Git Bash and Node 20.20.2. Both API files and both browser scripts passed syntax checks. |
+| Layout and design | Pass | Inspected headless Edge screenshots of all five pages at 320, 375, 768 and 1440px, 900px high, scale 1. No horizontal overflow in 20 combinations or with all Services details open. White and gray sections, ZE lockup, blue actions, 8px buttons and 12px cards. Balanced hero headline and changed tablet form fields to one column. Images decoded at all widths. |
+| Keyboard, contrast and interaction | Pass | Tab reached skip link, logo, menu toggle where visible and navigation with a visible outline. Enter opened the menu and each of 11 disclosures. Checked focus on form fields, summary controls and links. Computed visible text contrast at least 4.70:1 on page backgrounds. Stronger field borders and focus outlines. Reduced motion enabled. |
+| Home `/` | Pass | Four sections, unchanged H1, personal introduction and four benefits, explicit monthly fee concern, hypothetical class example and free consultation close. Portrait 220px below CTA on phones, 280px below at tablet and beside text at desktop. Hero CTA opens Contact. Approach link reaches Services. |
+| Services `/services/` | Pass | Price order and amounts verified ($350 and $2,000 starting prices, $150/hour). Scope, outside expenses, ownership and optional support visible. Three pricing details and eight owner questions expand without overflow. Monthly costs first. |
+| About `/about/` | Pass | Motivation, Fortune 500 experience, checkout experiments, store speed and automation tied to owner decisions. Repeat help optional. No case study or unsupported outcome published. |
+| Contact `/contact/` | Pass locally | Labels and two required fields intact. Static server failure retained input, focused the error and kept the confirmation closed at all widths. Existing local demo mode separately exercised busy state, focused confirmation and keyboard dismissal. No real inquiry sent. |
+| Privacy `/privacy/` | Pass | Tracking and inquiry disclosures intact. Confirmed common header, footer, readable text and keyboard navigation. |
+| Search, links and public boundary | Pass | Unique metadata, Open Graph, canonical URLs, one H1 per indexable page, semantic HTML, image alternatives, links and single factual ProfessionalService JSON-LD reviewed. Parsed sitemap XML, five canonical URLs and robots rules. `/problems-i-solve/` remains noindex and outside sitemap. Tested legacy AI and redesign links via that route. No private files or credentials found in public root. |
+| Local performance | Pass | Unthrottled loopback with analytics blocked. Early lab LCP samples 28 to 132 ms, observed CLS 0 during initial render. No new dependencies, scripts or image assets. Existing About PNG remains 2.25 MB, a potential slow-network cost. |
+| Routing or deployment configuration change | Not Applicable | No changes to routing, workflow, API or infrastructure. |
+
+### Owner perspective
+
+Editorial walkthrough using 06, without customer testing. The headline still leads with websites. The first paragraph adds customer growth and everyday technology help. The owner can bring an unfinished project, see how Zac looks for opportunities and understand who will do the work. A weekday class and an ad leading to the wrong page illustrate initiative without claiming results. Pricing and examples take more scrolling on phones, so the fee terms stay visible above the cards and the consultation requires no service selection. Business Foundations owns the positioning, 03 owns commercial terms and 05 describes the four-section draft.
+
+### Release scope
+
+Production deployment, live HTTPS and www checks for this revision, analytics events, field performance and end-to-end inquiry delivery are **Not Tested**. The December 19 record documents prior mailbox confirmation and delivery. Retain the mailbox and owner review gates. Verify the pull request preview and required checks before merge. No production release is authorized by this review.
+
+### Azure preview, PR #3
+
+**Pass** on [the preview](https://orange-glacier-0d38a4810-3.centralus.4.azurestaticapps.net/) for site revision `0ef7a1e` and PR head `3592b00`. [GitHub Actions run 50675278039](https://github.com/zseml/zacemmel-consulting/actions/runs/50675278039) passed validation and deployment. The close job only applies when the PR closes.
+
+- All six HTML routes, the stylesheet, both scripts, robots.txt and the sitemap returned HTTPS 200 and matched the local files after line ending normalization.
+- Edge passed at 320, 375, 768 and 1440px on each public page. Checked portrait placement, image decoding, contrast, visible keyboard focus, menu access, all 11 Services disclosures, consultation navigation, contact field access, approach link and legacy question links. No overflow. Initial lab LCP samples were 52 to 660 ms with no observed layout shift and analytics blocked.
+- An empty POST to the preview contact endpoint returned 422 with name and email errors. No valid request or notification was sent.
+- The follow-up changes only this QA record. Rechecked the diff, validator and JavaScript syntax. New visual and routing tests for this record alone are Not Applicable because the reviewed site and configuration are unchanged.
+
+## Flexible initial consultation, December 20, 2026
+
+Zac reviewed the homepage draft, clarified the flexible duration and approved the revised offer and deployment. The December 19 QA record confirms the business mailbox and a delivered notification. Contact routing, required fields, prices and analytics configuration are unchanged.
+
+| Local check for PR #3 | Result | Evidence |
+|---|---|---|
+| Diff, static site and syntax | Pass | `git diff --check`, `node scripts/validate-site.mjs` (all six routes), workflow Git Bash command `find api -type f -name '*.js' -print0 \| xargs -0 -r -n1 node --check` on both API files and syntax checks on both browser scripts. Node 20.20.2. |
+| Content and SEO | Pass | Home, About and Services invite a conversation without a time commitment. Only the Contact introduction offers a 15-minute phone call or up to 50 minutes. Search and social descriptions omit duration. Checked against 03, 04 and 05. Sitemap XML, metadata, structured data, links and public boundaries passed. |
+| Browser and accessibility | Pass | Local Edge at 320, 375, 768 and 1440px across all five pages. Inspected the revised copy, CTA positions and wrapping. No horizontal overflow, minimum measured text contrast 4.70:1. Keyboard navigation, visible focus, approach link, consultation CTA and 11 expanded details passed. Initial lab LCP samples 28 to 100 ms, observed CLS 0 with analytics blocked. |
+| Contact | Pass locally | Kept five fields and two required inputs. Checked keyboard focus and error recovery on a static server. Tested busy state, confirmation and dismissal with the local demo only. Live delivery was not retested. |
+| Routing or configuration change | Not Applicable | Content changes only. No deployment configuration or route changes. |
+
+### Flexible consultation preview
+
+**Pass** for `04267b6` in [PR #3](https://github.com/zseml/zacemmel-consulting/pull/3). [Run 50677613623](https://github.com/zseml/zacemmel-consulting/actions/runs/50677613623) passed. All six routes, two scripts, CSS, sitemap and robots returned HTTPS 200 and matched the reviewed files. At 320, 375, 768 and 1440px, Edge passed navigation, focus, contrast, contact access, expanded Services content and layout checks. An empty POST returned 422 with both required field errors. Only Contact mentions the flexible timing. The follow-up updates QA evidence only. Visual and routing changes for this record are Not Applicable. The local validator, diff and syntax checks were repeated.

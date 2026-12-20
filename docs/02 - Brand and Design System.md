@@ -1,9 +1,11 @@
-# Zac Emmel Consulting — Brand and Design System
+# Zac Emmel Consulting | Brand and Design System
 
-**Version:** 1.3  
+**Version:** 1.4
+
 **Established:** December 19, 2026  
-**Revised:** December 19, 2026  
-**Status:** Approved visual direction; implementation defaults subject to validation
+**Revised:** December 20, 2026
+
+**Status:** Visual decisions from v1.3 retained. Messaging revised for owner review.
 
 ## 1. Purpose and authority
 
@@ -15,7 +17,7 @@ This document defines the visual identity, voice and implementation standards fo
 
 The brand is professional, approachable, understated, personal, timeless and precise. Avoid flashy agency aesthetics, technical clutter, dramatic black sections, excessive gradients and gratuitous decoration.
 
-## 3. Logo and wordmark — Monogram and Wordmark (confirmed)
+## 3. Logo and wordmark | Monogram and Wordmark (confirmed)
 
 The approved primary logo is Option D: a minimal, understated **ZE monogram** positioned to the left of the **Zac Emmel** wordmark, with **CONSULTING** in smaller, widely tracked uppercase text beneath the name.
 
@@ -65,7 +67,7 @@ Implementation defaults: 4px base unit; spacing scale 4, 8, 12, 16, 24, 32, 48, 
 
 Start with mobile-first layouts; use flexible grids that collapse naturally, with approximate breakpoints at 640px and 1024px. Ensure no horizontal overflow at 320px viewport width. Keep navigation simple and content hierarchy obvious.
 
-## 7. Components — Modern Professional (confirmed)
+## 7. Components | Modern Professional (confirmed)
 
 - **Primary buttons:** Classic blue fill, white text, 8px radius, medium/semibold Inter. Target minimum height 44px, horizontal padding 20–24px. Clear hover, active, disabled and keyboard-focus states.
 - **Secondary buttons:** white or transparent background, blue text and blue outline, 8px radius. Do not compete visually with the primary action.
@@ -87,7 +89,14 @@ Use subtle, purposeful transitions (approximately 150–250ms as a starting poin
 
 ## 10. Voice and messaging
 
-Write in clear, concise, confident, approachable language. Prefer first person singular for Zac's personal consulting relationship; use company-level language only where appropriate. Lead with customer needs and tangible business value. Explain technical details in simple terms. Avoid jargon, inflated claims, unsupported SEO or AI visibility guarantees and invented testimonials. Follow the six pillars in Business Foundations. Homepage examples from design exploration are illustrative, not approved final copy.
+Use the positioning in Business Foundations as the single source of business value. The persona in 06 guides the language. Copy in 05 and on the site is an application of these principles, open to revision.
+
+- Write as Zac speaking directly to one owner. Respect their knowledge of the business. Recognize the pressure of a full day without assuming they are struggling.
+- Start with a situation they can picture. An owner can bring a half-finished idea or an awkward task without knowing the name of a service.
+- Show initiative and creativity through a question, an observation or a possible solution. Explain what Zac can investigate, what he can do himself and how the owner decides.
+- Connect experience to a practical benefit. Use familiar actions such as booking, calling or requesting a quote. Explain technical terms only where they help the decision.
+- Be clear about what the work costs and what the owner keeps. Lead with quality and usefulness. Avoid price comparisons, inflated claims, invented endorsements and promises about rankings or AI visibility.
+- Keep examples hypothetical unless evidence and permission support a client story. Use short paragraphs and give each section a distinct job.
 
 ## 11. Accessibility and implementation quality
 
@@ -120,3 +129,4 @@ Implementation defaults introduced to make the system actionable: detailed monog
 - **1.1:** Replaced the primary stacked wordmark with the minimal, understated ZE monogram and wordmark (Option D); updated supporting logo usage, navigation and evaluation references. All other design decisions remain unchanged.
 - **1.2:** Moved Zac's owner-approved AI-assisted portrait into the homepage hero after Zac requested a stronger personal introduction. Customer value and the primary action remain first in the reading order.
 - **1.3:** Reduced the hero portrait's visual size and removed the public AI-assisted caption at Zac's request. Internal provenance remains documented.
+- **1.4** Clarified personal voice, practical examples and the distinction between positioning and draft copy. Visual identity unchanged.
