@@ -61,3 +61,21 @@ Visitor browser execution, consent behavior imposed by the Google account, Analy
 Zac reviewed and approved the one-row phone header with the menu button at the right and the consultation link inside the expanded menu. Azure workflow run `50579619830` completed successfully. The live Home, Contact, Services, About and Privacy pages each return 200 with one mobile consultation link, the existing menu toggle, and CSS version 7. The CSS asset returns 200. Static checks found one H1 on each page, the correct `/contact/` destination, and the menu button connected to `main-navigation`. `git diff --check` passed.
 
 Visual rendering at 320, 375, 768 and 1440px, keyboard interaction in a browser, and actual overflow measurements were not retested. Headless browser screenshot generation was unavailable in this environment.
+
+## SEO checklist audit: December 20, 2026
+
+Checklist: `docs/07 - SEO Checklist.md`. This audit covers every HTML route in `src/`, including the non-indexable utility redirect.
+
+| Page or route | Status | Evidence and fixes |
+|---|---|---|
+| `/` | Pass | Unique title, description, canonical, one H1, Open Graph title/description/type/URL, valid `ProfessionalService` JSON-LD, crawlable navigation and descriptive image text. |
+| `/services/` | Pass | Unique title, description and canonical, one H1, page-specific Open Graph metadata, crawlable service and consultation links. |
+| `/about/` | Pass | Unique title, description and canonical, one H1, page-specific Open Graph metadata, informative image alt text and crawlable links. |
+| `/contact/` | Pass | Unique title, description and canonical, one H1, page-specific Open Graph metadata, server-delivered form content and crawlable navigation. |
+| `/privacy/` | Pass | Unique title, description and canonical, one H1, page-specific Open Graph metadata and crawlable navigation. |
+| `/problems-i-solve/` | Pass as utility redirect | Added `noindex,follow` and an HTML refresh fallback to `/services/#problems`; removed the duplicate canonical; kept it out of `sitemap.xml`. |
+| `robots.txt` and `sitemap.xml` | Pass locally | `robots.txt` names the canonical sitemap. `sitemap.xml` parses as valid XML and contains only the five indexable canonical pages. |
+| Internal links and JSON-LD | Pass locally | Local route targets resolve to existing public files. Homepage JSON-LD parses as valid `ProfessionalService` data. |
+| Deployed HTTP checks | Not Tested | Run after the SEO changes are deployed. Confirm each canonical URL, robots, sitemap, Open Graph tags and the utility redirect on `https://zacemmel.com/`. |
+
+Open Graph images remain not added because the project does not currently have a real approved social image. Search indexing, rankings, rich-result eligibility and AI discovery remain Not Tested and are not guaranteed by this checklist.
