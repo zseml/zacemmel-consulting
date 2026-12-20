@@ -1,102 +1,74 @@
 # Zac Emmel Consulting — Homepage
 
-**Version:** 1.3 (approved for publication)  
+**Version:** 1.6 (local draft)
 **Date:** December 19, 2026  
 **URL:** https://zacemmel.com/
 
 ## 1. Page purpose and authority
 
-Create a concise homepage for local service-based business owners that communicates what Zac does, recognizes their problems, introduces four services, establishes trust and invites a conversation. Follow documents 01–04, including Brand and Design System v1.3. Five core sections are the agreed direction. Zac approved this revised hero and introduction for publication on December 19, 2026.
+Introduce Zac, explain the benefits for small business owners and invite a conversation. The combined approach and trust section replaces the separate services overview and trust section.
 
 ## 2. Audience and conversion
 
 Audience: owners in Sammamish, Issaquah, Redmond, Bellevue and surrounding Eastside communities. They may already have an agency, a website that underperforms, or no website. The first pain point must explicitly address substantial monthly website management fees with unclear value.
 
-Primary CTA: **Let's talk about your business**. Use the same destination in hero, header and closing CTA; shorter label “Let's talk” is acceptable in navigation. Destination is Contact when functional. Secondary actions are contextual links to Services, Approach and About, not competing prominent CTAs. Follow the preview and release rules in 04 for incomplete pages.
+Primary CTA: **Let's talk about your business**. Use the same destination in hero, header and why-work-with-me CTA; shorter label “Let's talk” is acceptable in navigation. Destination is Contact when functional. Secondary actions are contextual links to Services and About, not competing prominent CTAs. Follow the preview and release rules in 04 for incomplete pages.
 
 ## 3. Page structure and proposed copy
 
-Use five core sections, approximately 350–500 words of main copy as a flexible guide, not a minimum. Header and footer are shared site components. Use white/soft gray backgrounds, generous whitespace, precise alignment and no dark sections. Do not add unapproved extra sections or invented evidence.
+Use three core sections. Header and footer are shared site components. Use white/soft gray backgrounds, generous whitespace, precise alignment and no dark sections. Do not add unapproved extra sections or invented evidence.
 
 ### 01 — Hero
 
 **Purpose:** Explain the offer and audience immediately. The headline and primary action lead; Zac's portrait supports the personal connection.
 
-**Eyebrow:** Digital consulting for local small businesses
+**Eyebrow:** Websites and marketing for small businesses
 
-**H1:** Helping your business reach more customers.
+**H1:** You run a great business. Your website should show it.
 
-**Body :** I'm Zac Emmel, a Sammamish-based digital consultant. I help local small businesses build a stronger online presence through clear websites, practical marketing and dependable support. I listen to your goals, explain your options in plain language and recommend only what your business needs — with clear costs.
+Use the brand blue on “Your website should show it.” Keep the first sentence in the standard dark text.
+
+**Body:** I'm Zac Emmel. I build websites and help small businesses get found online, attract more customers, and make the most of their marketing budget.
+
+**Trust paragraph:** With more than 20 years of experience in technology and digital marketing at a Fortune 500 company, I bring that expertise to your business with personal attention, straightforward advice, and transparent pricing.
 
 **Primary CTA:** Let's talk about your business
 
-**Supporting line :** Serving small businesses across the Eastside.
+**Local review note:** Zac requested this hero rewrite for local preview. Geography is intentionally omitted from the hero so owners outside Seattle do not read it as a service restriction. The Fortune 500 background is owner supplied; the exact draft wording remains subject to local review. This revision does not change the geographic focus maintained in Business Foundations or approve production publication.
+
+**Portrait size:** Zac approved reducing the portrait to a maximum width of 280px on desktop and 220px on mobile. Keep it responsive within the available space and below the CTA on mobile.
 
 **Layout:** Bright white hero with copy beside Zac's owner-approved portrait on desktop. Keep the portrait smaller than the text area so the pitch leads. On mobile, keep the headline, body and CTA before a smaller portrait. Do not add a public production-method caption or describe the portrait as an unedited photograph. Keep generous whitespace and readable copy; do not make the image necessary to understand the offer.
 
-### 02 — Customer pain points
+### 02: Customer benefits
 
-**Purpose:** Help owners recognize their own frustrations, especially unclear monthly fees.
+**Purpose:** Lead with concrete benefits while acknowledging the underlying concerns, especially unclear monthly fees. Zac requested this outcome-led treatment and an open layout inspired by his training website example.
 
-**H2:** Sound familiar?
+**Eyebrow:** What matters to your business
 
-**Intro:** Running a business is hard enough. Your website and digital marketing should help, not add unnecessary costs or complications.
+**H2:** More confidence. Less to manage.
 
-Four pain points, in this order:
+**Intro:** Your website and marketing should support the business you want to run.
 
-1. **Paying monthly fees without seeing the value?** You're paying a substantial monthly fee for website management but aren't sure what work is being done or how it benefits your business.
-2. **Your website doesn't do your business justice.** You've built a great business, but your online presence doesn't reflect the quality or personality of your work.
-3. **Not attracting enough customers?** You're struggling to reach the right people or turn website visitors into inquiries.
-4. **Too much to manage?** You want to focus on your business, not complicated technology, website updates or chasing down your provider.
+Three benefits, in this order:
 
-**Layout:** Soft gray section, four compact white bordered cards in a two-by-two desktop grid, stacking naturally on mobile. First pain point first in DOM and visually prominent through placement and clear language; do not use sensational colors, unsupported dollar figures or aggressive comparisons.
+1. **Less to manage. Clear costs.** Paying hundreds a month for your website? I’ll help you understand what that covers. You can hire me for occasional updates without signing up for a monthly management plan.
+2. **Be proud of what customers see.** A website that reflects the quality of your work, explains what you offer and shows customers what makes your business worth choosing.
+3. **Help the right customers find you.** Help people find your business through search engines and AI tools, understand what you offer and get in touch.
 
-### 03 — Services
+**Layout:** Soft gray section with a centered heading and introduction, then three open columns on desktop, stacking at 800px and below. No card borders or numbers. Small blue outline icons support each benefit; hide these decorative SVGs from assistive technology. Keep costs first in DOM and visually. Avoid outcome guarantees or invented results. Zac requested three benefits, combining dependable support and clear costs in the first item.
 
-**Purpose:** Show clear solutions to the problems above without technical jargon.
+### 03. How I work
 
-**H2:** How I can help.
+Use a white section with the heading “Understand first. Recommend second.” Explain that Zac assesses the business before recommending changes. Pair this with three points covering Fortune 500 experience, direct accountability and honest costs. Mention the free first conversation.
 
-**Intro:** The right solution depends on your business. I'll help you understand what needs improving and what is worth investing in.
-
-| Card heading | Body | Future destination |
-|---|---|---|
-| Website Development | Build a professional website that reflects your business, attracts prospective customers and avoids unnecessary ongoing costs. | `/services/#development` |
-| Website Optimization | Improve the website you already have. Make your message clearer and help more visitors take the next step. | `/services/#optimization` |
-| Website Management | Get dependable support when you need it, with transparent costs and no unnecessary monthly fees. | `/services/#management` |
-| Digital Marketing | Reach more of the right customers through thoughtful campaigns and clear measurement of your investment. | `/services/#marketing` |
-
-**Layout:** White section, four consistent white cards with subtle borders and 12px radius. Two columns on desktop, one on mobile unless space permits otherwise. Use descriptive links only when destinations exist. Optional simple outline icons if useful; not required.
-
-### 04 — Why work with me
-
-**Purpose:** Establish personal connection and professional credibility; summarize the pillars without reproducing the full foundations document.
-
-**H2:** More than a website developer.
-
-**Body :** My work draws on experience in AI and digital marketing technology. I research your opportunities and recommend what makes sense for your business — even if that means you don't need a new website.
-
-**Supporting paragraph:** Details matter. I care about getting them right, explaining the value of my work and respecting your investment. Your website and digital assets belong to you. You should stay with me because you want to, not because you have to.
-
-**Secondary links:** Get to know me (About); See how I work (Approach), once available.
-
-**Layout:** Soft gray, text-led section with a clear heading and readable paragraphs. The portrait appears in the hero, so do not repeat it here. Any employer references must be factual, approved and not imply endorsement; omit Microsoft name by default pending review.
-
-### 05 — Closing CTA
-
-**Purpose:** Make the next step simple and low pressure.
-
-**H2:** It starts with a conversation.
-
-**Body:** Let's talk about your business, what's working, what's frustrating and where you'd like to go. I'll help you understand the options and whether I can help.
-
-**Primary CTA:** Let's talk about your business
-
-**Layout:** Centered white section, concise copy and a single primary blue button. No promises of free assessments, guaranteed growth or response times.
+Place the primary contact button first, followed by “Learn more about my approach” linking to /services/#approach. Keep the detailed service descriptions and expandable examples on /services/.
 
 ## 4. Shared header and footer
 
-Header: approved ZE monogram + Zac Emmel / CONSULTING wordmark, linked home; Services, Approach, About and primary CTA when destinations exist. Mobile navigation must be accessible. Footer: approved brand, actual navigation, local service area, confirmed contact and applicable privacy link. Do not display an unverified email address, phone number, social profile or client logos.
+Header: approved ZE monogram + Zac Emmel / CONSULTING wordmark, linked home; Home, Services, About and primary CTA when destinations exist. Mobile navigation must be accessible. Footer: approved brand, actual navigation, local service area, confirmed contact and applicable privacy link. Do not display an unverified email address, phone number, social profile or client logos.
+
+Footer contact details: Zac supplied `(425) 891-9951` for business contact. Display it as a tap-to-call link (`tel:+14258919951`) alongside `zac@zacemmel.com`. Use three clear groups: brand and brief business description, Get in touch, and Explore navigation. Keep the footer bright, with readable text and a separated copyright row. The location describes where Zac is based without restricting the audience to the Eastside.
 
 ## 5. SEO configuration (proposed)
 
@@ -115,10 +87,10 @@ In addition to all site-wide checks in 04, verify:
 | Check | Pass condition |
 |---|---|
 | Clarity | Hero communicates audience, service category and tangible value without relying on imagery |
-| Pain points | Substantial recurring website fees and unclear value explicitly appear first in pain-point section |
-| Services | Exactly four confirmed categories, customer-facing benefits, no invented pricing or guarantees |
+| Customer benefits | Outcome-led open layout; substantial recurring website fees and unclear value explicitly addressed in the first benefit |
+| Services | Approach link opens the assessment process on Services |
 | Trust | Authentic personal introduction, discovery-first approach, ownership and transparent value commitments |
-| Layout | Five core sections, light design, v1.3 logo and portrait direction, responsive cards, restrained hero portrait |
+| Layout | Three core sections, ending with the why-work-with-me CTA and then the footer; light design, v1.3 logo and portrait direction, responsive columns, restrained hero portrait |
 | CTA | Consistent primary action, functional destination, no broken supporting links |
 | SEO | Page-specific metadata, canonical, heading hierarchy and accurate structured data verified |
 | Evidence | No unapproved case studies, fake photos, endorsements or claims of measured results |

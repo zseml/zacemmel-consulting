@@ -1,6 +1,6 @@
 # Zac Emmel Consulting — Website Requirements
 
-**Version:** 1.0 (working draft)  
+**Version:** 1.2 (working draft)
 **Date:** December 19, 2026
 
 ## 1. Purpose and authority
@@ -16,16 +16,31 @@ Help local service-based business owners recognize relevant problems, understand
 | Page | Proposed path | Purpose | Release |
 |---|---|---|---|
 | Home | `/` | Value proposition, pain points, services, trust and CTA | Initial |
-| Services | `/services/` | Scope and benefits of four services | Initial supporting page |
-| Approach | `/approach/` | Discovery-first process and transparent engagement | Initial supporting page |
-| About | `/about/` | Zac's background, motivation and pillars | Initial supporting page |
+| Services | `/services/` | Introduction, assessment process, six service topics including website care, eight expandable owner questions with monthly website fees first and contact CTA | Initial supporting page |
+| About | `/about/` | Why Zac works with small businesses, relevant experience and what clients can expect | Local draft |
 | Contact | `/contact/` | Initiate a conversation | Initial supporting page |
 | Work | `/work/` | Approved client case studies | Later, when evidence and permissions exist |
 | Privacy | `/privacy/` | Accurate notice for actual data collection and processing | Before applicable collection/tracking |
 
-Header: monogram and wordmark link home; Services, Approach, About, primary “Let's talk” CTA. Footer: brand, relevant navigation, verified contact details and applicable privacy notice. Do not publish links to nonexistent pages or placeholder content. During homepage-only preview, use real in-page anchors for available content and omit unavailable links; restore full navigation when destinations are implemented. Four service links may target anchors on Services once available.
+Header: monogram and wordmark link home; Home, Services, About, primary “Let's talk” CTA. Footer: brand, relevant navigation, verified contact details and applicable privacy notice. Do not publish links to nonexistent pages or placeholder content. During homepage-only preview, use real in-page anchors for available content and omit unavailable links; restore full navigation when destinations are implemented. Use /services/#approach for the homepage approach link. Keep /problems-i-solve/ as a compatibility link to /services/#problems and preserve existing question fragments.
+
+Footer contact details: Zac supplied `(425) 891-9951` for business contact. Display it as a tap-to-call link (`tel:+14258919951`) alongside `zac@zacemmel.com`. Use three clear groups: brand and brief business description, Get in touch, and Explore navigation. Keep the footer bright, with readable text and a separated copyright row. The location describes where Zac is based without restricting the audience to the Eastside.
+
+### About Zac page structure (draft)
+
+The page answers “Why would I trust Zac with my business?” Use the personal story in [Business Foundations](<01 - Business Foundations.md#why-zac-works-with-small-businesses>) as the source for Zac’s motivation. Write in his voice.
+
+1. **Meet Zac.** Pair a brief first-person introduction with his portrait. Open with his connection to people who run small businesses.
+2. **Why I work with small businesses.** Give the story room here. Start with the pride his friends and family take in their work. Describe the uncertainty of choosing help online and the disappointment of paying too much for unnecessary services and getting poor work. Close with what Zac finds rewarding about helping owners focus on their customers and earn a living doing what they love.
+3. **Experience I bring to your business.** Connect more than 20 years in technology and Fortune 500 digital marketing experience to everyday decisions. For example, explain how testing online checkouts helps Zac spot where customers get stuck. Keep the employer unnamed and omit unapproved metrics.
+4. **What you can expect from me.** Show how those experiences influence Zac’s advice. Give a concrete example of recommending a small fix, explaining costs and keeping what works. Link to `/services/#approach` for the full process.
+5. **Let’s talk about your business.** Invite owners to share what they’d like to improve, even if they don’t know which service to ask for. Link to `/contact/`.
+
+Keep friends and family anonymous. Their experiences are background for Zac’s story, not client testimonials.
 
 ## 4. Architecture and deployment
+
+Local layout refinement: use consistent container alignment on the contact page, a 32–40px/600 page title, 24–28px/600 form headings and 18px introductory text. Keep the contact introduction compact with 48px vertical padding, and place the form 48px below it. Footer defaults: 40px top padding, 32px column gaps, 15px group labels and contact text, 24px spacing before the copyright divider. Use compact 30px minimum-height footer link rows on desktop and 44px minimum-height rows on devices with coarse pointers for touch access. Preserve responsive stacking. These are local implementation refinements for review.
 
 - Lightweight semantic HTML, centralized CSS design tokens, minimal JavaScript, no application framework unless justified and approved.
 - GitHub source control and GitHub Actions deployment to Azure Static Web Apps; Cloudflare registrar/DNS. Use personal commercial accounts, not employer resources.
@@ -42,7 +57,7 @@ Use the approved v1.3 design system: light Apple-inspired Premium Simplicity, In
 
 Primary action: “Let's talk” / “Let's talk about your business,” directing to a genuine introductory inquiry, not an unconfirmed booking workflow. The implemented contact form fields are name, email, optional business name, optional website URL and optional description of needed help. It posts to the managed Azure Static Web Apps API, which validates and stores each inquiry in Azure Table Storage before attempting notification through Azure Communication Services Email. Keep required fields minimal. Credentials remain server-side in Azure application settings. Validate inputs server-side, provide a honeypot and best-effort rate limit, accessible error/success states and a real tested delivery path. No client-side secrets or simulated successful submissions.
 
-For an initial preview, a clearly identified email link is acceptable only after the business address is confirmed operational. Otherwise keep preview nonpublic and mark contact not ready. Do not claim a free consultation, response time or scheduling availability without approval. Do not collect sensitive personal information unnecessarily.
+For an initial preview, a clearly identified email link is acceptable only after the business address is confirmed operational. Otherwise keep preview nonpublic and mark contact not ready. Zac confirmed the first conversation is free. Explain that paid work begins after agreement on work and price. Show phone and email above the form and accept website addresses without a protocol. Do not promise a response time or scheduling availability without approval. Do not collect sensitive personal information unnecessarily.
 
 ## 7. Search and AI discoverability
 

@@ -1,7 +1,8 @@
 # Zac Emmel Consulting
 ## Business Foundations
 
-**Version:** 1.0  
+**Version:** 1.1
+
 **Established:** December 19, 2026
 
 ---
@@ -13,6 +14,14 @@ Small business owners deserve access to exceptional digital expertise from someo
 We exist to help small businesses realize their potential through thoughtful digital solutions, authentic relationships and responsible use of technology.
 
 We believe business owners should receive meaningful value for their investment, understand what they are paying for and retain ownership of what they pay to create.
+
+### Why Zac works with small businesses
+
+Zac has friends and family who run small businesses. They love their work and know their customers well. They also know people need to be able to find them online. What’s often unclear is who to turn to for help, what they actually need and what a fair price looks like.
+
+Zac has seen people close to him pay too much for services they didn’t need and still get disappointing work. Those experiences shape how he advises business owners. He takes time to understand what they want to accomplish, explains what’s worth paying for and points out what’s already working well.
+
+What Zac finds most fulfilling is helping owners succeed in work they care about. Their businesses are their livelihoods. Taking the technical work off their hands gives them more time for the customers who depend on them.
 
 ## 2. Mission
 

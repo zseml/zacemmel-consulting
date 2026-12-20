@@ -94,4 +94,4 @@ The introductory conversation is the proposed homepage entry point. Whether it i
 
 ## 7. Open commercial decisions
 
-Pricing, payment terms, consultation boundaries, detailed service packages, response-time commitments and third-party costs remain open. They do not block drafting the homepage. No public prices or service guarantees until approved.
+The first conversation is free. Pricing for paid work, payment terms, further consultation boundaries, detailed service packages, response-time commitments and third-party costs remain open. They do not block drafting the homepage. No public prices or service guarantees until approved.

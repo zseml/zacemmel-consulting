@@ -7,11 +7,12 @@
   <meta name="description" content="Practical website, marketing and automation services for small businesses, recommended around what your business actually needs.">
   <link rel="canonical" href="https://zacemmel.com/services/">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/styles.css?v=4">
+  <script src="/site.js?v=4" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header"><div class="container header-inner"><a class="brand" href="/" aria-label="Zac Emmel Consulting, home"><span class="brand-mark" aria-hidden="true">ZE</span><span class="brand-words"><strong>Zac Emmel</strong><span>CONSULTING</span></span></a><nav aria-label="Main navigation" class="site-nav"><a href="/">Home</a><a href="/services/" aria-current="page">Services</a><a href="/about/">About</a></nav><a class="button button-small header-cta" href="/contact/">Let's talk</a></div></header>
+  <header class="site-header"><div class="container header-inner"><a class="brand" href="/" aria-label="Zac Emmel Consulting, home"><span class="brand-mark" aria-hidden="true">ZE</span><span class="brand-words"><strong>Zac Emmel</strong><span>CONSULTING</span></span></a><nav id="main-navigation" aria-label="Main navigation" class="site-nav"><a href="/">Home</a><a href="/services/" aria-current="page">Services</a><a href="/about/">About</a></nav><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-navigation"><span class="menu-icon" aria-hidden="true"></span><span class="sr-only">Open menu</span></button><a class="button button-small header-cta" href="/contact/">Let's talk</a></div></header>
   <main id="main">
     <section class="section contact-hero">
       <div class="container">
@@ -25,7 +26,7 @@
       <h2>How I work</h2>
       <ol class="process-steps" role="list">
         <li><h3 class="illustrated-title"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 14H8l-5 4V6a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v5M7 9h6M10 17v1a1 1 0 0 0 1 1h6l4 3V11a2 2 0 0 0-2-2"/></svg>Understand your business</h3><p>I ask what you do, who you serve and what a good result looks like for you. Are you trying to fill a class, sell more products or spend less time on paperwork?</p></li>
-        <li><h3 class="illustrated-title"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0ZM16 16l5 5M7 12l3-3 2 2 2-2"/></svg>Look under the hood</h3><p>If signups are slow, I’ll check how people find your class, try booking on my phone and make sure the signup reaches you.</p></li>
+        <li><h3 class="illustrated-title"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0ZM16 16l5 5M7 12l3-3 2 2 2-2"/></svg>Look under the hood</h3><p>I look at how people find your business, what happens when they reach your website and where they may be getting stuck. Then I work out what needs attention and what’s already working well.</p></li>
         <li><h3 class="illustrated-title"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5H6a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V6a1 1 0 0 0-1-1h-3M9 3h6v4H9zM9 14l2 2 5-5"/></svg>Recommend what makes sense</h3><p>I’ll explain what’s working, what I’d fix first and what it would cost. If your current website only needs a small change, I’ll tell you.</p></li>
       </ol>
     </section>
@@ -38,25 +39,14 @@
   <article><h3 class="illustrated-title"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 3v6c0 5-4 9-8 11-4-2-8-6-8-11V5zM8.5 11.5l2.5 2.5 5-5"/></svg>Website care and support</h3><p>Need to change your hours, fix a form or keep your site up to date? I offer one-time fixes and ongoing support. Even if I build your website, a monthly management plan is optional. I’ll explain separate costs like hosting and renewing your domain name.</p></article>
           <article><h3 class="illustrated-title"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0Z"/></svg>Helping customers find you</h3><p>I improve how your services and location are described so Google and AI tools can understand what you offer. I also review which ads lead to calls, bookings or sales.</p></article>
           <article><h3 class="illustrated-title"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V7q0-2 2-2ZM7 3v4m10-4v4M3 10h18M9 15l2 2 4-4"/></svg>More inquiries and bookings</h3><p>I check where visitors leave before getting in touch. I can simplify a contact form, make class times easier to find or fix a booking step that fails on a phone.</p></article>
-          <article><h3 class="illustrated-title"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l2 13H3zM9 10V6a3 3 0 1 1 6 0v4"/></svg>Selling online</h3><p>I customize Shopify stores so shoppers can compare products, choose the right options and complete their orders. I check where shoppers leave and test changes to see what helps.</p></article>
+          <article id="checkout"><h3 class="illustrated-title"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l2 13H3zM9 10V6a3 3 0 1 1 6 0v4"/></svg>Selling online</h3><p>I customize Shopify stores so shoppers can compare products, choose the right options and complete their orders. I check where shoppers leave and test changes to see what helps.</p></article>
           <article><h3 class="illustrated-title"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0ZM12 7v5l4 2"/></svg>Saving time on everyday tasks</h3><p>I connect forms to the tools you already use and set up AI chat to answer common questions when it makes sense for your customers.</p></article>
         </div>
       </div>
     </section>
 
-    <section class="container service-band about-grid project-example" aria-labelledby="project-title">
-      <div>
-        <p class="eyebrow">An example of my work</p>
-        <h2 id="project-title">Helping people picture what training could do for them</h2>
-      </div>
-      <div class="zac-story">
-        <p>On a personal training website, I showed what getting stronger can mean outside the gym. I used everyday examples, like carrying groceries or climbing stairs more comfortably.</p>
-        <p>I put a photo of a trainer working with a client near the top of the page, alongside a clear way to request a consultation. Visitors could see what a session looks like and how to get started.</p>
-      </div>
-    </section>
-
     <section class="container service-band questions" id="problems">
-      <h2>Common problems I solve</h2>
+      <h2>Common questions I help with</h2>
       <details id="website-fees">
         <summary>I’m paying hundreds of dollars a month for my website. What am I actually getting?</summary>
         <p>If you have a simple website and you’re paying hundreds of dollars a month just to keep it online, I’d take a closer look at that bill.</p>
@@ -66,40 +56,32 @@
         <p>I’ll compare the yearly cost of your plan with paying for changes as you need them. Before you cancel anything, we’ll check who controls your website and domain name, how to access your backups and which features and support you’d lose.</p>
       </details>
       <details id="website-quality">
-        <summary>My website doesn’t reflect the quality of my work.</summary>
-        <p>I’ll ask you to walk me through a project you’re proud of. Then we’ll look at what a new customer sees on your site. A few photos and a short explanation of how you solved a customer’s problem can show the care that goes into your work.</p>
-      </details>
-      <details id="redesign">
-        <summary>Do I really need a new website, or can we improve what I have?</summary>
-        <p>I’ll try the things your customers do most, like finding a service or requesting a quote on a phone. If a clearer menu or a shorter form would solve the problem, I’ll start there. If your current site makes those changes expensive, I’ll compare the cost of fixing it with starting fresh.</p>
-      </details>
-      <details id="search">
-        <summary>My competitors show up on Google. Why don’t I?</summary>
-        <p>I check whether Google can find your pages and compare the words on them with what customers search for. If you repair furnaces, a page that explains the repairs you handle and the towns you serve gives customers more to go on than “Our services.”</p>
-      </details>
-      <details id="signups">
-        <summary>People visit my website. Why does hardly anyone get in touch?</summary>
-        <p>I check which pages people visit and where they leave. Then I send test inquiries from different devices and check your inbox. If the form says “Thanks” but the message never arrives, I’d fix delivery first.</p>
-      </details>
-      <details id="advertising">
-        <summary>I’m paying for advertising. Is it actually bringing in customers?</summary>
-        <p>Say you spend $800 a month promoting a beginner fitness class. I’d compare bookings with the searches you paid for and follow the ads myself. If a click leads to your homepage, I’d try sending people straight to the class schedule and compare the cost per booking.</p>
+        <summary>My business is better than my website makes it look.</summary>
+        <p>I’ll learn what makes customers choose you, then look at whether your website shows that. We might improve the words, photos or layout. I’ll check whether the site you have can do the job before recommending a new one.</p>
       </details>
       <details id="support">
-        <summary>My website person takes forever to respond.</summary>
-        <p>I’ll ask which changes tend to get held up and how quickly you need them. A broken booking form needs attention sooner than a new team photo. We’ll agree on how to reach me, what I can handle and when you can expect a reply.</p>
+        <summary>I need someone to take care of my website. Can you help?</summary>
+        <p>Tell me what you need help with, whether it’s an overdue update, a broken form or simply having someone you can contact when something goes wrong. I’ll review what’s already covered by your current plan and recommend support that fits how often you need it. Occasional help doesn’t require a monthly management plan.</p>
+      </details>
+      <details id="search">
+        <summary>How can more of the right customers find me online?</summary>
+        <p>I’ll ask who you want to reach and how customers find you today. Then I’ll check whether your website clearly explains what you offer and where you work, and whether search engines can find those pages. We’ll focus on the changes that make sense for your business.</p>
+      </details>
+      <details id="signups">
+        <summary>My website isn’t bringing in many calls or inquiries. What’s going wrong?</summary>
+        <p>I’ll check how easy it is to understand what you offer and reach you, especially on a phone. I’ll test forms and follow messages through to your inbox. If we have reliable visitor information, I’ll also look for where people leave. That helps us decide what to fix first.</p>
+      </details>
+      <details id="advertising">
+        <summary>I’m paying for ads, but are they bringing in customers?</summary>
+        <p>I’ll check what you’re paying for, where the ads send people and what happens after they click. Then we can compare that spending with the calls, bookings or sales you can trace back to it and decide what’s worth changing.</p>
       </details>
       <details id="paperwork">
-        <summary>I’m spending too much time on repetitive administrative work.</summary>
-        <p>I follow one inquiry from the first message through to the invoice. If you copy names and addresses into a spreadsheet by hand, I can connect the form to that sheet and leave you in control of reviewing the invoice.</p>
-      </details>
-      <details id="checkout">
-        <summary>People add products to their cart but never complete their purchase.</summary>
-        <p>I’ll check where shoppers leave and try checking out on a phone. If shipping costs only appear at the last step, for example, I’d test showing them earlier and see whether more shoppers finish their orders.</p>
+        <summary>I’m spending too much time entering the same information in different places.</summary>
+        <p>I’ll follow a task you repeat, from the first customer message to the last place you enter their details. If it makes sense, I can connect the tools you already use so you enter information once and still review anything important before it goes out.</p>
       </details>
       <details id="ai">
         <summary>I keep hearing about AI. Can it actually help my business?</summary>
-        <p>I’ll ask what takes up your time each week. If you answer the same questions every day, adding clear answers to your website might be enough. If each request needs a personal reply, we could try using AI to draft responses for you to review before sending.</p>
+        <p>You wouldn’t use a sledgehammer to put a nail in the wall. AI is powerful, but the right tool depends on the job. I’ll first understand what you want to accomplish and what isn’t working. If AI would help, I’ll explain how. If a clearer website page, a better form or a simpler tool would do the job, I’ll recommend that.</p>
       </details>
     </section>
 
