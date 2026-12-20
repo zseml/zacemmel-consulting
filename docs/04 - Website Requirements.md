@@ -1,6 +1,6 @@
 # Zac Emmel Consulting | Website Requirements
 
-**Version:** 1.3 (working draft)
+**Version:** 1.4 (working draft)
 
 **Revised:** December 20, 2026
 
@@ -73,7 +73,9 @@ Retain the approved v1.3 visual decisions documented in 02 v1.4, including light
 
 ## 6. Contact and conversion
 
-Primary action: "Request Free Consultation," linking to `/contact/` from the header and primary page CTAs. Offer a free, no-obligation, 50-minute consultation where owners can ask questions and receive practical advice that is useful whether or not they hire Zac. Coordinate scheduling personally after form submission; a request does not book a meeting. The implemented contact form fields are name, email, optional business name, optional website URL and optional description of needed help. It posts to the managed Azure Static Web Apps API, which validates and stores each inquiry in Azure Table Storage before attempting notification through Azure Communication Services Email. Keep required fields minimal. Credentials remain server-side in Azure application settings. Validate inputs server-side, provide a honeypot and best-effort rate limit, accessible error/success states and a real tested delivery path. No client-side secrets or simulated successful submissions.
+Use “Request Free Consultation” to link to `/contact/` from the header and primary page actions. Welcome quick questions and offer practical advice with no obligation to hire Zac. Reserve timing details for the Contact introduction, following 03 section 5. Offer a brief 15-minute phone call or up to 50 minutes for a deeper discussion. Keep durations out of the other pages and search descriptions. Zac follows up personally to agree on a time and length. The form requests a conversation without booking a slot or asking the owner to choose a duration.
+
+The implemented contact form fields are name, email, optional business name, optional website URL and optional description of needed help. It posts to the managed Azure Static Web Apps API, which validates and stores each inquiry in Azure Table Storage before attempting notification through Azure Communication Services Email. Keep required fields minimal. Credentials remain server-side in Azure application settings. Validate inputs server-side, provide a honeypot and best-effort rate limit, accessible error/success states and a real tested delivery path. No client-side secrets or simulated successful submissions.
 
 Keep phone and email in the footer. Accept website addresses without a protocol. Explain that work and pricing are agreed before paid work starts. Avoid promises about response times or availability and discourage submission of sensitive information.
 

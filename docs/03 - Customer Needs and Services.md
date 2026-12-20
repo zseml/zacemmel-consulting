@@ -1,6 +1,6 @@
 # Zac Emmel Consulting | Customer Needs and Services
 
-**Version:** 1.1 (working draft)
+**Version:** 1.2 (working draft)
 
 **Revised:** December 20, 2026
 
@@ -90,7 +90,7 @@ Custom consulting can start with a business decision or an unfinished idea. Zac 
 5. Deliver, evaluate and explain the value of the work.
 6. Offer ongoing support only where appropriate.
 
-The first consultation is free, lasts 50 minutes and carries no obligation. Owners can bring questions and get practical advice without picking a service. Zac arranges a time personally after a request. A full audit, detailed research or implementation requires separate agreement. Discovery depth depends on the work.
+The initial consultation is free and carries no obligation. Owners can choose a brief 15-minute introductory phone call or take up to 50 minutes to discuss their business in more depth. These are flexible options for one conversation. There is no minimum time commitment. Owners can bring questions and get practical advice without picking a service. Zac arranges a time personally after a request. A full audit, detailed research or implementation requires separate agreement. Discovery depth depends on the work.
 
 ## 6. Evidence and messaging guardrails
 

@@ -1,6 +1,6 @@
 # Zac Emmel Consulting | Homepage
 
-**Version:** 1.8 (review draft)
+**Version:** 1.9 (review draft)
 
 **Revised:** December 20, 2026
 
@@ -23,7 +23,7 @@ Use **Request Free Consultation** in the header, hero and closing section. All t
 - Eyebrow “Websites, marketing and technology”.
 - Keep the H1 **You run a great business. Your website should show it.** Use classic blue for the second sentence.
 - Introduce Zac by name. Explain how he helps small businesses attract the right customers, improve websites and simplify everyday work. Pair fresh ideas and direct involvement through completion with more than 20 years in technology and digital marketing at a Fortune 500 company. Keep the employer unnamed.
-- Follow the primary action with “50 minutes. No obligation.”
+- Follow the primary action with “No pressure. No obligation.” Leave timing to the Contact page.
 - Place the owner-approved portrait beside the copy on desktop (maximum 280px) and after the action on phones (maximum 220px). Preserve the internal image guidance in 02.
 
 ### 02. You have enough on your plate.
@@ -43,7 +43,7 @@ Invite a goal, frustration or idea. Use a single hypothetical example of filling
 
 ### 04. Let’s talk about your idea.
 
-Close with the practical value of Zac’s personal advice. The free 50-minute consultation helps the owner decide what to do first and what can wait, with no obligation to hire Zac. Place the primary action immediately before the shared footer.
+Close with the practical value of Zac’s personal advice. Invite the owner to share a goal or describe where they feel stuck. Explain that Zac will help them decide what to do first and what can wait. Follow the primary action with “Free advice. No obligation to hire me.” End with the shared footer.
 
 ## 4. Shared components and search
 

@@ -129,3 +129,15 @@ Production deployment, live HTTPS and www checks for this revision, analytics ev
 - Edge passed at 320, 375, 768 and 1440px on each public page. Checked portrait placement, image decoding, contrast, visible keyboard focus, menu access, all 11 Services disclosures, consultation navigation, contact field access, approach link and legacy question links. No overflow. Initial lab LCP samples were 52 to 660 ms with no observed layout shift and analytics blocked.
 - An empty POST to the preview contact endpoint returned 422 with name and email errors. No valid request or notification was sent.
 - The follow-up changes only this QA record. Rechecked the diff, validator and JavaScript syntax. New visual and routing tests for this record alone are Not Applicable because the reviewed site and configuration are unchanged.
+
+## Flexible initial consultation, December 20, 2026
+
+Zac reviewed the homepage draft, clarified the flexible duration and approved the revised offer and deployment. The December 19 QA record confirms the business mailbox and a delivered notification. Contact routing, required fields, prices and analytics configuration are unchanged.
+
+| Local check for PR #3 | Result | Evidence |
+|---|---|---|
+| Diff, static site and syntax | Pass | `git diff --check`, `node scripts/validate-site.mjs` (all six routes), workflow Git Bash command `find api -type f -name '*.js' -print0 \| xargs -0 -r -n1 node --check` on both API files and syntax checks on both browser scripts. Node 20.20.2. |
+| Content and SEO | Pass | Home, About and Services invite a conversation without a time commitment. Only the Contact introduction offers a 15-minute phone call or up to 50 minutes. Search and social descriptions omit duration. Checked against 03, 04 and 05. Sitemap XML, metadata, structured data, links and public boundaries passed. |
+| Browser and accessibility | Pass | Local Edge at 320, 375, 768 and 1440px across all five pages. Inspected the revised copy, CTA positions and wrapping. No horizontal overflow, minimum measured text contrast 4.70:1. Keyboard navigation, visible focus, approach link, consultation CTA and 11 expanded details passed. Initial lab LCP samples 28 to 100 ms, observed CLS 0 with analytics blocked. |
+| Contact | Pass locally | Kept five fields and two required inputs. Checked keyboard focus and error recovery on a static server. Tested busy state, confirmation and dismissal with the local demo only. Live delivery was not retested. |
+| Routing or configuration change | Not Applicable | Content changes only. No deployment configuration or route changes. |
