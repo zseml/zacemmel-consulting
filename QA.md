@@ -47,3 +47,11 @@ Zac approved publication of the revised Contact page. Azure workflow run `505780
 The live form accepted one labeled release test with `201 {"ok":true}`. The corresponding email, subject `New consultation request from Release Test`, arrived in the connected mailbox from `donotreply@zacemmel.com` on December 19, 2026. This confirms the storage acceptance and notification path for that submission. Name and email remain the only required fields. Static checks found no broken internal links in the release. The workflow deploys `src/` as the public app directory. Requests for `/AGENTS.md` and `/docs/01%20-%20Business%20Foundations.md` returned the homepage fallback, with no internal file contents.
 
 Responsive rendering, keyboard operation, contrast in the rendered page, and performance metrics were not retested for this release. The existing `www` canonical redirect issue remains open.
+
+## Google Tag Manager release: `3caf72d`
+
+Zac provided container `GTM-K9X78834`, confirmed that automatic collection of user-provided contact details is intentional, and requested direct loading without an in-site consent prompt. The initial consent-panel revision was replaced by `3caf72d`. Azure workflow run `50579021625` completed successfully.
+
+The live Home, Contact, Services, About and Privacy pages each return 200 and include the direct GTM script. None contains the removed tracking-choice button. The public GTM container returns 200 and includes Google Analytics destination `G-B3BPLD4FGW`. The Privacy page describes the configured automatic detection of contact details. Static checks found one H1 on each of the five pages and one GTM script per page. `git diff --check` passed.
+
+Visitor browser execution, consent behavior imposed by the Google account, Analytics reporting, page performance, and rendered mobile and desktop appearance were not tested. Headless Chrome could not produce a screenshot in this environment.
