@@ -1,7 +1,7 @@
 # Zac Emmel Consulting: SEO Checklist
 
-**Version:** 1.0  
-**Established:** December 20, 2026  
+**Version:** 1.0
+**Established:** December 20, 2026
 **Status:** Project checklist
 
 Use this checklist for every public release. It implements the search and AI discoverability requirements in `04 - Website Requirements.md` and the homepage requirements in `05 - Homepage.md`. Record evidence in `QA.md`. Do not treat a checklist result as proof of rankings, traffic, citations or AI recommendations.
