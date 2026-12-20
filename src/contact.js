@@ -26,6 +26,10 @@
   });
   const status = document.getElementById('form-status');
   const submit = form.querySelector('button[type="submit"]');
+  const isProductionHost = ['zacemmel.com', 'www.zacemmel.com'].includes(window.location.hostname);
+  const localDemoMode = !isProductionHost
+    ? new URLSearchParams(window.location.search).get('contact-demo')
+    : '';
   const fields = ['name', 'email', 'businessName', 'websiteUrl', 'helpWith'];
 
   function clearErrors() {
@@ -57,29 +61,47 @@
     status.textContent = '';
     submit.disabled = true;
     submit.setAttribute('aria-busy', 'true');
+    submit.classList.add('is-submitting');
+    submit.textContent = 'Sending...';
     try {
       const inquiry = Object.fromEntries(new FormData(form).entries());
       const address = inquiry.websiteUrl.trim();
       inquiry.websiteUrl = /^[^\s/:@]+\.[^\s/:@]+(?:[/?#]|$)/.test(address)
         ? 'https://' + address
         : address;
-      const response = await fetch('/api/contact', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify(inquiry)
-      });
+      const response = localDemoMode
+        ? await new Promise((resolve) => {
+          window.setTimeout(() => resolve({
+            ok: localDemoMode === 'success',
+            status: localDemoMode === 'success' ? 201 : 503,
+            json: async () => localDemoMode === 'success'
+              ? { ok: true }
+              : { message: 'Demo error: the simulated service is unavailable.' }
+          }), 900);
+        })
+        : await fetch('/api/contact', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify(inquiry)
+        });
       const data = await response.json().catch(() => ({}));
       if (!response.ok || data.ok !== true) {
         if (data.errors) showErrors(data.errors);
         status.className = 'form-status form-status-error';
-        status.textContent = data.message || 'Please check the form and try again.';
+        status.textContent = data.message || (response.status >= 500
+          ? 'The consultation service is temporarily unavailable. Please email zac@zacemmel.com instead.'
+          : 'Please check the form and try again.');
         status.focus();
         return;
       }
       form.reset();
       status.className = 'form-status form-status-success';
-      status.innerHTML = "<strong>Thanks for reaching out!</strong><br>I've received your consultation request. I'll be in touch personally to find a time that works for you. I look forward to learning more about your business.";
-      status.focus();
+      status.textContent = 'Your consultation request was submitted.';
+      if (dialog && typeof dialog.showModal === 'function') {
+        dialog.showModal();
+        const done = dialog.querySelector('[data-contact-close]:not(.dialog-close)');
+        (done || closer).focus();
+      } else status.focus();
     } catch (error) {
       status.className = 'form-status form-status-error';
       status.textContent = 'The form could not be submitted. Please email zac@zacemmel.com instead.';
@@ -87,6 +109,8 @@
     } finally {
       submit.disabled = false;
       submit.removeAttribute('aria-busy');
+      submit.classList.remove('is-submitting');
+      submit.textContent = 'Request Free Consultation';
     }
   });
 }());

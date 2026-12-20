@@ -811,6 +811,13 @@ a:focus-visible {
   background:rgba(18,18,20,.56)
 }
 
+.contact-dialog[open] { animation:dialog-in .2s ease-out }
+.contact-dialog-inner > p:not(.eyebrow) { color:#48484c; font-size:18px; line-height:1.6; max-width:560px }
+.dialog-close { position:absolute; top:16px; right:16px; width:44px; height:44px; border:0; border-radius:8px; background:transparent; color:var(--color-muted); font-size:30px; line-height:1; cursor:pointer }
+.dialog-close:hover { background:#f5f5f7; color:var(--color-text) }
+.dialog-close:focus-visible { outline:3px solid #8fc5f5; outline-offset:2px }
+@keyframes dialog-in { from { opacity:0; transform:translateY(12px) scale(.98) } to { opacity:1; transform:none } }
+
 .contact-dialog-inner {
   position:relative;
   max-height:calc(100vh - 32px);
@@ -943,6 +950,12 @@ a:focus-visible {
   cursor:wait;
   opacity:.65
 }
+.submit-loading { display:none; align-items:center; gap:10px }
+.is-submitting .submit-label { display:none }
+.is-submitting .submit-loading { display:inline-flex }
+.is-submitting::before { content:""; width:16px; height:16px; margin-right:10px; border:2px solid rgba(255,255,255,.45); border-top-color:#fff; border-radius:50%; animation:spin .7s linear infinite }
+.loading-spinner { width:16px; height:16px; border:2px solid rgba(255,255,255,.45); border-top-color:#fff; border-radius:50%; animation:spin .7s linear infinite }
+@keyframes spin { to { transform:rotate(360deg) } }
 
 .contact-trap {
   position:absolute;
@@ -1326,6 +1339,10 @@ a:focus-visible {
 
 .button {
   transition:none
+}
+
+.contact-dialog[open], .loading-spinner {
+  animation:none
 }
 
 
