@@ -39,3 +39,11 @@ Status: deployed; storage acceptance is verified, but email notification still n
 | Email notification | Not verified | The real submission was accepted, but no matching message was found in the connected mailbox. Check the stored row's `EmailStatus`, ACS sender verification and Function logs. |
 | Spam protection | Pass for initial proportionate controls | Hidden honeypot plus five submissions per IP per hour per Function instance. This is best effort, not a distributed abuse-control system. |
 | Deployment | Pass | JavaScript managed API deployment commit `b1807fa` completed successfully in workflow run `50540683762`. The live route responds at `https://zacemmel.com/api/contact`; invalid input returns `422` and a controlled real submission returns `201`. |
+
+## Free consultation release: `e2dbc7d`
+
+Zac approved publication of the revised Contact page. Azure workflow run `50578028672` completed successfully. The live `/contact/` page returns 200 with the shorter free 50-minute consultation introduction, no phone or email in that introduction, and the updated form. The homepage and supporting pages return 200, and the homepage uses the standard consultation CTA.
+
+The live form accepted one labeled release test with `201 {"ok":true}`. The corresponding email, subject `New consultation request from Release Test`, arrived in the connected mailbox from `donotreply@zacemmel.com` on December 19, 2026. This confirms the storage acceptance and notification path for that submission. Name and email remain the only required fields. Static checks found no broken internal links in the release. The workflow deploys `src/` as the public app directory. Requests for `/AGENTS.md` and `/docs/01%20-%20Business%20Foundations.md` returned the homepage fallback, with no internal file contents.
+
+Responsive rendering, keyboard operation, contrast in the rendered page, and performance metrics were not retested for this release. The existing `www` canonical redirect issue remains open.
