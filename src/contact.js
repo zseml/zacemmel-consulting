@@ -4,7 +4,8 @@
   if (!form) return;
   const dialog = document.getElementById('contact-dialog');
   const openers = document.querySelectorAll('[data-contact-open]');
-  const closer = dialog && dialog.querySelector('[data-contact-close]');
+  const closers = dialog ? dialog.querySelectorAll('[data-contact-close]') : [];
+  const closer = closers[0];
   let lastTrigger;
 
   function closeDialog() {
@@ -20,7 +21,7 @@
     dialog.showModal();
     form.elements.name.focus();
   }));
-  if (closer) closer.addEventListener('click', closeDialog);
+  closers.forEach((button) => button.addEventListener('click', closeDialog));
   if (dialog) dialog.addEventListener('click', (event) => {
     if (event.target === dialog) closeDialog();
   });
