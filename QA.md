@@ -141,3 +141,7 @@ Zac reviewed the homepage draft, clarified the flexible duration and approved th
 | Browser and accessibility | Pass | Local Edge at 320, 375, 768 and 1440px across all five pages. Inspected the revised copy, CTA positions and wrapping. No horizontal overflow, minimum measured text contrast 4.70:1. Keyboard navigation, visible focus, approach link, consultation CTA and 11 expanded details passed. Initial lab LCP samples 28 to 100 ms, observed CLS 0 with analytics blocked. |
 | Contact | Pass locally | Kept five fields and two required inputs. Checked keyboard focus and error recovery on a static server. Tested busy state, confirmation and dismissal with the local demo only. Live delivery was not retested. |
 | Routing or configuration change | Not Applicable | Content changes only. No deployment configuration or route changes. |
+
+### Flexible consultation preview
+
+**Pass** for `04267b6` in [PR #3](https://github.com/zseml/zacemmel-consulting/pull/3). [Run 50677613623](https://github.com/zseml/zacemmel-consulting/actions/runs/50677613623) passed. All six routes, two scripts, CSS, sitemap and robots returned HTTPS 200 and matched the reviewed files. At 320, 375, 768 and 1440px, Edge passed navigation, focus, contrast, contact access, expanded Services content and layout checks. An empty POST returned 422 with both required field errors. Only Contact mentions the flexible timing. The follow-up updates QA evidence only. Visual and routing changes for this record are Not Applicable. The local validator, diff and syntax checks were repeated.
