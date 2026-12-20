@@ -1,11 +1,12 @@
-# Zac Emmel Consulting — Customer Needs and Services
+# Zac Emmel Consulting | Customer Needs and Services
 
-**Version:** 1.0 (working draft)  
-**Date:** December 19, 2026
+**Version:** 1.1 (working draft)
+
+**Revised:** December 20, 2026
 
 ## 1. Purpose and authority
 
-Define the customer problems, service portfolio and customer-facing benefits that inform the website, sales conversations and marketing. Subordinate to `01 - Business Foundations.md`. Service categories are confirmed; detailed scope and commercial terms are proposed until agreed with each customer. This is not a pricing sheet or contractual service-level agreement.
+Use the positioning in `01 - Business Foundations.md` to connect customer needs to work Zac can undertake. The four service areas describe capabilities. Section 7 maps them to the three approved ways of pricing work. Examples are possible scope, subject to agreement with each customer.
 
 ## 2. Target customers
 
@@ -17,14 +18,18 @@ These are working hypotheses to validate in customer conversations, not findings
 
 | ID | Customer's perspective | Relevant services |
 |---|---|---|
-| P01 | I'm paying a substantial monthly website management fee and don't understand what I'm getting for my money. | All four, especially management and development |
+| P01 | I'm paying a substantial monthly website management fee and don't understand what I'm getting for my money. | Across services, especially management and development |
 | P02 | My website doesn't reflect the quality or uniqueness of my business. | Development, optimization |
 | P03 | Not enough of the right customers know my business exists. | Marketing, development, optimization |
 | P04 | My website receives visitors but generates too few inquiries. | Optimization, development, marketing |
 | P05 | I don't have time to manage my website; updates are difficult or my provider is unresponsive. | Management, development |
 | P06 | I don't know what digital investments are worthwhile or where to start. | Discovery across all services |
+| P07 | Between customers, marketing and website updates, I keep putting off a project I care about. | Planning and hands-on project work |
+| P08 | I need someone to spot things I might miss and help me decide what to try. | Customer research, marketing, experimentation |
+| P09 | I keep entering the same details. Could the tools I already pay for help? | Technology advice and automation |
+| P10 | I’d like someone who knows my business and follows through when I need help, without a long contract. | As-needed support across services |
 
-Additional discovery considerations: dependence on a provider, lack of control of digital assets, unnecessary platform complexity, and unclear marketing performance.
+Additional discovery considerations include dependence on a provider, lack of control of digital assets, unnecessary platform complexity, and unclear marketing performance.
 
 ### Cross-service commitment
 
@@ -32,9 +37,9 @@ Customers should always understand what they are paying for, why they are paying
 
 ## 4. Service portfolio
 
-### S01 — Website Development
+### S01 | Website Development
 
-**Customer benefit:** A better website that reflects the quality of your business, without unnecessary ongoing costs.
+**Customer benefit:** A website that shows the quality of your work and makes it easy for customers to act.
 
 **When appropriate:** No website, an inadequate digital presence, an obsolete or costly platform, or a rebuild justified by business needs and total cost of ownership. Do not prescribe a rebuild simply because a site looks dated.
 
@@ -42,7 +47,7 @@ Customers should always understand what they are paying for, why they are paying
 
 **Engagement:** One-time scoped project. Ongoing management and marketing are optional, separate services. Customer owns and controls commissioned assets subject to disclosed third-party licenses.
 
-### S02 — Website Optimization
+### S02 | Website Optimization
 
 **Customer benefit:** Get more value from the website you already have.
 
@@ -52,7 +57,7 @@ Customers should always understand what they are paying for, why they are paying
 
 **Engagement:** Scoped improvement project or explicitly agreed ongoing optimization. Recommend only a justified rebuild.
 
-### S03 — Website Management
+### S03 | Website Management
 
 **Customer benefit:** Dependable website support without unnecessary monthly fees.
 
@@ -62,7 +67,7 @@ Customers should always understand what they are paying for, why they are paying
 
 **Engagement:** As-needed support for occasional requests; optional recurring agreement for genuine ongoing needs. No mandatory subscription after a website build. Recurring fees must correspond to clearly understood services or availability, even when no changes are requested in a given month.
 
-### S04 — Digital Marketing
+### S04 | Digital Marketing
 
 **Customer benefit:** Help more of the right customers discover your business.
 
@@ -71,6 +76,10 @@ Customers should always understand what they are paying for, why they are paying
 **Proposed scope:** Audience and competitor research, campaign strategy, channel selection, advertising, landing pages, local discoverability, analytics, reporting and optimization. Select channels according to the business and budget, not a predetermined package.
 
 **Engagement:** Scoped strategy/project or ongoing campaign engagement. Advertising spend is separately approved and distinguished from consulting fees. Explain results, limitations and attribution; never guarantee rankings, AI recommendations, leads or revenue.
+
+### Work that spans service areas
+
+Custom consulting can start with a business decision or an unfinished idea. Zac can research how customers choose a service, compare tools, plan and launch a campaign, test a booking change or use analytics to see where people stop. For repetitive work, consider simpler steps, connecting existing tools and practical uses of artificial intelligence (AI), such as grouping feedback for human review. Agree on which parts Zac will plan, implement and evaluate.
 
 ## 5. Discovery-first engagement
 
@@ -81,7 +90,7 @@ Customers should always understand what they are paying for, why they are paying
 5. Deliver, evaluate and explain the value of the work.
 6. Offer ongoing support only where appropriate.
 
-The introductory conversation is the proposed homepage entry point. Whether it is free and how much evaluation/research precedes a paid engagement are not yet approved. Proposed model: introductory conversation and limited preliminary evaluation, followed by paid deeper research or implementation as scoped. Do not advertise a free audit or promise extensive free work before approval.
+The first consultation is free, lasts 50 minutes and carries no obligation. Owners can bring questions and get practical advice without picking a service. Zac arranges a time personally after a request. A full audit, detailed research or implementation requires separate agreement. Discovery depth depends on the work.
 
 ## 6. Evidence and messaging guardrails
 
@@ -92,6 +101,14 @@ The introductory conversation is the proposed homepage entry point. Whether it i
 - Explain work and costs plainly; preserve customer ownership, independence and portability.
 - Track agreed measures such as qualified inquiries, contact completion, campaign spend and attributable outcomes where feasible; baseline first and distinguish observed outcomes from estimates.
 
-## 7. Open commercial decisions
+## 7. Approved public pricing
 
-The first conversation is free. Zac approved these public starting prices for the Services page: website improvements from $350, a new website from $2,000, and custom projects and consulting at $150 per hour. The displayed service inclusions describe possible work, not a fixed package. Agree on the specific scope and price before paid work begins. Hosting, domains, advertising spend and other third-party services are separate costs. Payment terms, further consultation boundaries and response-time commitments remain open. Do not state a service guarantee or imply a fixed package beyond the agreed scope.
+| Services page category | Price | Examples of possible work |
+|---|---|---|
+| Website improvements | From $350 | Focused improvements to an existing site (S02) |
+| New website | From $2,000 | Planning, design, development and handover (S01) |
+| Custom projects and consulting | $150/hour | Website care (S03), digital marketing (S04), experiments, technology advice, automation or hands-on projects |
+
+Agree on scope and price before paid work begins. These examples do not define fixed packages. Hosting, domain names, advertising spend, platform fees and other third-party costs are separate. Explain and agree on them in advance. No retainer is required.
+
+Payment terms, further consultation boundaries and response-time commitments remain open. Do not state a service guarantee or imply a fixed package beyond the agreed scope.

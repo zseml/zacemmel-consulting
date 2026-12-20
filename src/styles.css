@@ -40,7 +40,7 @@ a:hover {
   color:var(--color-accent-hover)
 }
 
-a:focus-visible {
+a:focus-visible,button:focus-visible,summary:focus-visible {
   outline:3px solid var(--color-accent);
   outline-offset:4px;
   border-radius:3px
@@ -273,7 +273,14 @@ a:focus-visible {
   text-transform:uppercase
 }
 
+@media(min-width:1001px) {
+  .hero .hero-inner {
+    grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr)
+  }
+}
+
 .hero h1 {
+  text-wrap:balance;
   margin:0;
   font-size:clamp(40px,4.4vw,62px);
   line-height:1.1;
@@ -333,29 +340,34 @@ a:focus-visible {
 
 .benefits-grid {
   display:grid;
-  grid-template-columns:repeat(3,minmax(0,1fr));
-  gap:32px
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:48px 32px;
+  max-width:960px;
+  margin-inline:auto
 }
 
 .benefit {
-  min-width:0;
-  text-align:center
+  max-width:420px;
+  margin-inline:auto;
+  text-align:center;
+  text-wrap:pretty
 }
 
 .benefit-icon {
   display:block;
   width:48px;
   height:48px;
-  margin:0 auto 24px;
+  margin:0 auto 16px;
   color:var(--color-accent)
 }
 
 .benefit h3 {
-  margin:0 0 14px;
+  margin:0 0 12px;
   font-size:22px;
   line-height:1.35;
   font-weight:600;
-  letter-spacing:-.02em
+  letter-spacing:-.02em;
+  text-wrap:balance
 }
 
 .benefit p {
@@ -366,21 +378,7 @@ a:focus-visible {
 }
 
 @media(max-width:800px) {
-  .header-inner {position:relative}
-  .menu-toggle {display:block;order:4;flex:none}
-  .header-cta {order:3;margin-left:auto}
-  .site-nav {order:2;position:absolute;top:calc(100% + 12px);left:0;right:0;display:none;z-index:10;flex-direction:column;align-items:stretch;gap:0;padding:8px;background:var(--color-bg);border:1px solid var(--color-border);border-radius:12px;box-shadow:0 8px 24px rgba(29,29,31,.08)}
-  .site-nav.is-open {display:flex}
   .site-nav a {padding:12px 14px;font-size:16px}
-  .benefits-grid {
-    grid-template-columns:1fr;
-    gap:40px 32px
-  }
-
-  .benefit {
-    max-width:480px;
-    margin-inline:auto
-  }
 }
 
 @media(max-width:639px) {
@@ -467,7 +465,7 @@ a:focus-visible {
   flex-direction:column;
   padding:32px;
   border:1px solid var(--color-border);
-  border-radius:22px;
+  border-radius:12px;
   background:var(--color-bg);
   box-shadow:0 2px 8px rgba(29,29,31,.035)
 }
@@ -501,7 +499,7 @@ a:focus-visible {
   align-items:center;
   justify-content:center;
   padding:10px 18px;
-  border-radius:999px;
+  border-radius:8px;
   color:#fff;
   background:var(--color-accent);
   font-size:15px;
@@ -693,7 +691,7 @@ a:focus-visible {
   gap:14px
 }
 
-.process-steps p {
+.process-steps li p:not(.eyebrow) {
   margin-top:12px
 }
 
@@ -712,7 +710,8 @@ a:focus-visible {
 .questions summary {cursor:pointer;padding:20px 0}
 .questions summary::marker,.questions summary:hover {color:var(--color-accent-hover)}
 .questions p {max-width:74ch;padding-bottom:24px}
-.service-band .zac-story p + p {margin-top:20px}
+.service-band .zac-story p + p,.service-band.zac-story p + p {margin-top:20px}
+.service-band.zac-story p + h2 {margin-top:40px}
 .zac-story .help-link {margin-top:12px}
 .service-band p.zac-background {max-width:70ch;margin-bottom:16px}
 .service-band.about-grid h2 {margin:0}
@@ -724,6 +723,7 @@ a:focus-visible {
 }
 @media(max-width:800px) {
   .owner-story img {order:1}
+  .contact-form .form-grid {grid-template-columns:1fr}
 }
 
 .service-band.service-close {
@@ -732,7 +732,8 @@ a:focus-visible {
 }
 
 .service-close h2 {
-  max-width:24ch;
+  text-wrap:balance;
+  max-width:32ch;
   margin:0 auto 20px
 }
 
@@ -744,7 +745,6 @@ a:focus-visible {
 .service-band.service-close p.contact-note {
   margin:16px auto 0
 }
-.trust-actions {flex-wrap:wrap}
 
 @media(max-width:800px) {
   .process-steps,.service-list article {grid-template-columns:1fr}
@@ -836,18 +836,8 @@ a:focus-visible {
   border-top:1px solid var(--color-border)
 }
 
-.trust-cta {
-  grid-column:1/-1;
-  justify-self:center
-}
-
-.trust-actions {
-  grid-column:1/-1;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  gap:28px;
-  margin-top:8px
+.trust-list + .help-link {
+  margin:16px 0 0 32px
 }
 
 .contact-note {
@@ -1016,7 +1006,6 @@ a:focus-visible {
 .contact-dialog-inner > p:not(.eyebrow) { color:#48484c; font-size:18px; line-height:1.6; max-width:560px }
 .dialog-close { position:absolute; top:16px; right:16px; width:44px; height:44px; border:0; border-radius:8px; background:transparent; color:var(--color-muted); font-size:30px; line-height:1; cursor:pointer }
 .dialog-close:hover { background:#f5f5f7; color:var(--color-text) }
-.dialog-close:focus-visible { outline:3px solid #8fc5f5; outline-offset:2px }
 @keyframes dialog-in { from { opacity:0; transform:translateY(12px) scale(.98) } to { opacity:1; transform:none } }
 
 .contact-dialog-inner {
@@ -1056,7 +1045,7 @@ a:focus-visible {
 }
 
 .dialog-close:focus-visible {
-  outline:3px solid #8fc5f5;
+  outline:3px solid var(--color-accent-hover);
   outline-offset:2px
 }
 
@@ -1083,7 +1072,7 @@ a:focus-visible {
 
 .form-field input,.form-field textarea {
   width:100%;
-  border:1px solid #a8a8ad;
+  border:1px solid var(--color-muted);
   border-radius:8px;
   padding:12px 14px;
   color:var(--color-text);
@@ -1093,12 +1082,17 @@ a:focus-visible {
   line-height:1.4
 }
 
+.form-field input::placeholder {
+  color:var(--color-muted);
+  opacity:1
+}
+
 .form-field textarea {
   resize:vertical
 }
 
 .form-field input:focus-visible,.form-field textarea:focus-visible {
-  outline:3px solid #8fc5f5;
+  outline:3px solid var(--color-accent-hover);
   outline-offset:2px;
   border-color:#005bb8
 }
@@ -1435,7 +1429,7 @@ a:focus-visible {
 
 .pricing-section {padding-block:64px}
 .pricing-heading {margin-bottom:30px}
-.pricing-card {padding:24px;border-radius:20px}
+.pricing-card {padding:24px}
 .pricing-label {margin-bottom:22px}
 .price-amount {font-size:36px}
 
@@ -1480,7 +1474,6 @@ a:focus-visible {
 }
 
   .form-grid {
-  grid-template-columns:1fr;
   gap:12px
 }
 
