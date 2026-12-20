@@ -55,3 +55,9 @@ Zac provided container `GTM-K9X78834`, confirmed that automatic collection of us
 The live Home, Contact, Services, About and Privacy pages each return 200 and include the direct GTM script. None contains the removed tracking-choice button. The public GTM container returns 200 and includes Google Analytics destination `G-B3BPLD4FGW`. The Privacy page describes the configured automatic detection of contact details. Static checks found one H1 on each of the five pages and one GTM script per page. `git diff --check` passed.
 
 Visitor browser execution, consent behavior imposed by the Google account, Analytics reporting, page performance, and rendered mobile and desktop appearance were not tested. Headless Chrome could not produce a screenshot in this environment.
+
+## Phone navigation release: `5106c6a`
+
+Zac reviewed and approved the one-row phone header with the menu button at the right and the consultation link inside the expanded menu. Azure workflow run `50579619830` completed successfully. The live Home, Contact, Services, About and Privacy pages each return 200 with one mobile consultation link, the existing menu toggle, and CSS version 7. The CSS asset returns 200. Static checks found one H1 on each page, the correct `/contact/` destination, and the menu button connected to `main-navigation`. `git diff --check` passed.
+
+Visual rendering at 320, 375, 768 and 1440px, keyboard interaction in a browser, and actual overflow measurements were not retested. Headless browser screenshot generation was unavailable in this environment.
