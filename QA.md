@@ -91,6 +91,6 @@ The Lighthouse ARD audit received homepage HTML from `/.well-known/ard.json` bec
 | API JavaScript syntax | Pass | `node --check` passed for both API JavaScript files. |
 | Diff formatting | Pass | `git diff --check` passed. |
 | Visual layout | Not Applicable | The change only affects request routing and has no HTML, CSS or interaction changes. |
-| Pull request checks | Pass | GitHub Actions run `50663772600` completed the site validator and Azure preview deployment successfully. |
+| Pull request checks | Pass | GitHub Actions run `50664065366` completed the site validator and Azure preview deployment successfully on the final PR commit. |
 | Pull request preview response | Pass | `GET https://orange-glacier-0d38a4810-1.centralus.4.azurestaticapps.net/.well-known/ard.json` returned `404 Not Found` with Azure's 404 page, not homepage HTML. |
-| Production deployment | Pending | Merge only after all checks pass again on the final PR commit. Verify the live ARD path after the production deployment. |
+| Production deployment | Pass | PR #1 merged as `c5e04cc`. GitHub Actions run `50664347179` passed the site validator and Azure deployment. The live homepage returned 200 and `https://zacemmel.com/.well-known/ard.json` returned `404 Not Found`. |
