@@ -412,7 +412,7 @@ function contrastRatio(first, second) {
   return (lighter + 0.05) / (darker + 0.05);
 }
 
-const cssColors = Object.fromEntries([...css.matchAll(/(--[a-z-]+)\s*:\s*(#[0-9a-f]{3}|#[0-9a-f]{6})/gi)].map((match) => [match[1], match[2]]));
+const cssColors = Object.fromEntries([...css.matchAll(/(--[a-z-]+)\s*:\s*(#[0-9a-f]{6}(?![0-9a-f])|#[0-9a-f]{3}(?![0-9a-f]))/gi)].map((match) => [match[1], match[2]]));
 const contrastPairs = [
   ['--color-text', '--color-bg', 4.5],
   ['--color-muted', '--color-bg', 4.5],
