@@ -1,6 +1,6 @@
 # Zac Emmel Consulting — Homepage
 
-**Version:** 1.6 (local draft)
+**Version:** 1.7 (local draft)
 **Date:** December 19, 2026  
 **URL:** https://zacemmel.com/
 
@@ -10,7 +10,7 @@ Introduce Zac, explain the benefits for small business owners and invite a conve
 
 ## 2. Audience and conversion
 
-Audience: owners in Sammamish, Issaquah, Redmond, Bellevue and surrounding Eastside communities. They may already have an agency, a website that underperforms, or no website. The first pain point must explicitly address substantial monthly website management fees with unclear value.
+Audience: owners in Sammamish, Issaquah, Redmond, Bellevue and surrounding Eastside communities. They may already have an agency, a website that underperforms, or no website. The benefits section must clearly address unnecessary monthly website management fees and the importance of knowing what they pay for.
 
 Primary CTA: **Request Free Consultation**. Use the same label and destination in the hero, header and why-work-with-me CTA. Destination is Contact when functional. Secondary actions are contextual links to Services and About, not competing prominent CTAs. Follow the preview and release rules in 04 for incomplete pages.
 
@@ -44,19 +44,15 @@ Use the brand blue on “Your website should show it.” Keep the first sentence
 
 **Purpose:** Lead with concrete benefits while acknowledging the underlying concerns, especially unclear monthly fees. Zac requested this outcome-led treatment and an open layout inspired by his training website example.
 
-**Eyebrow:** What matters to your business
-
-**H2:** More confidence. Less to manage.
-
-**Intro:** Your website and marketing should support the business you want to run.
+**H2:** What you can expect
 
 Three benefits, in this order:
 
-1. **Less to manage. Clear costs.** Paying hundreds a month for your website? I’ll help you understand what that covers. You can hire me for occasional updates without signing up for a monthly management plan.
-2. **Be proud of what customers see.** A website that reflects the quality of your work, explains what you offer and shows customers what makes your business worth choosing.
-3. **Help the right customers find you.** Help people find your business through search engines and AI tools, understand what you offer and get in touch.
+1. **A website you're proud of.** A professional website that reflects the quality of your work, clearly explains what you offer, and gives customers a reason to choose you.
+2. **More customers finding you.** Help more people discover your business when they're searching for the products or services you offer.
+3. **No unnecessary monthly fees.** Know exactly what you're paying for. Get help when you need it, without being locked into an expensive monthly management plan.
 
-**Layout:** Soft gray section with a centered heading and introduction, then three open columns on desktop, stacking at 800px and below. No card borders or numbers. Small blue outline icons support each benefit; hide these decorative SVGs from assistive technology. Keep costs first in DOM and visually. Avoid outcome guarantees or invented results. Zac requested three benefits, combining dependable support and clear costs in the first item.
+**Layout:** Soft gray section with a centered heading and no eyebrow or introduction, then three open columns on desktop, stacking at 800px and below. No card borders or numbers. Small blue outline icons support each benefit; hide these decorative SVGs from assistive technology. Make the costs heading direct and visible. Avoid outcome guarantees or invented results.
 
 ### 03. How I work
 
@@ -87,7 +83,7 @@ In addition to all site-wide checks in 04, verify:
 | Check | Pass condition |
 |---|---|
 | Clarity | Hero communicates audience, service category and tangible value without relying on imagery |
-| Customer benefits | Outcome-led open layout; substantial recurring website fees and unclear value explicitly addressed in the first benefit |
+| Customer benefits | Outcome-led open layout; unnecessary monthly website fees and clear costs explicitly addressed in the third benefit |
 | Services | Approach link opens the assessment process on Services |
 | Trust | Authentic personal introduction, discovery-first approach, ownership and transparent value commitments |
 | Layout | Three core sections, ending with the why-work-with-me CTA and then the footer; light design, v1.3 logo and portrait direction, responsive columns, restrained hero portrait |
@@ -99,4 +95,4 @@ Record current implementation and deployment test results in `QA.md`; this table
 
 ## 7. Items to review before public launch
 
-Confirm any future copy changes; finalize logo artwork and favicon; replace the AI-assisted portrait with a genuine photo if desired; ensure supporting pages or valid alternative anchors exist; verify domain, HTTPS, accessibility, privacy and live functionality after each release. Reed Elite Training is a potential future case study only after client permission; no outcomes claimed without evidence. Pricing and detailed consultation terms remain unpublished.
+Confirm any future copy changes; finalize logo artwork and favicon; replace the AI-assisted portrait with a genuine photo if desired; ensure supporting pages or valid alternative anchors exist; verify domain, HTTPS, accessibility, privacy and live functionality after each release. Reed Elite Training is a potential future case study only after client permission; no outcomes claimed without evidence. Public starting prices are presented on Services. Payment terms and detailed consultation boundaries remain open.

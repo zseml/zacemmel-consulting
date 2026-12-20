@@ -94,4 +94,4 @@ The introductory conversation is the proposed homepage entry point. Whether it i
 
 ## 7. Open commercial decisions
 
-The first conversation is free. Pricing for paid work, payment terms, further consultation boundaries, detailed service packages, response-time commitments and third-party costs remain open. They do not block drafting the homepage. No public prices or service guarantees until approved.
+The first conversation is free. Zac approved these public starting prices for the Services page: website improvements from $350, a new website from $2,000, and custom projects and consulting at $150 per hour. The displayed service inclusions describe possible work, not a fixed package. Agree on the specific scope and price before paid work begins. Hosting, domains, advertising spend and other third-party services are separate costs. Payment terms, further consultation boundaries and response-time commitments remain open. Do not state a service guarantee or imply a fixed package beyond the agreed scope.
