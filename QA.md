@@ -79,3 +79,18 @@ Checklist: `docs/07 - SEO Checklist.md`. This audit covers every HTML route in `
 | Deployed HTTP checks | Not Tested | Run after the SEO changes are deployed. Confirm each canonical URL, robots, sitemap, Open Graph tags and the utility redirect on `https://zacemmel.com/`. |
 
 Open Graph images remain not added because the project does not currently have a real approved social image. Search indexing, rankings, rich-result eligibility and AI discovery remain Not Tested and are not guaranteed by this checklist.
+
+## ARD fallback correction: December 20, 2026
+
+The Lighthouse ARD audit received homepage HTML from `/.well-known/ard.json` because the Azure Static Web Apps navigation fallback rewrote the missing JSON path to `/index.html`. This site does not publish an ARD resource. The feature branch excludes `/.well-known/*` from that fallback so the absent manifest can return 404 instead of HTML.
+
+| Check | Status | Evidence / remaining check |
+|---|---|---|
+| Static Web Apps config | Pass | `src/staticwebapp.config.json` parses as JSON and excludes `/.well-known/*`. No `src/.well-known/ard.json` exists. |
+| Site validator | Pass | Node 20 ran `scripts/validate-site.mjs`; all deterministic checks passed, including the new fallback exclusion check. |
+| API JavaScript syntax | Pass | `node --check` passed for both API JavaScript files. |
+| Diff formatting | Pass | `git diff --check` passed. |
+| Visual layout | Not Applicable | The change only affects request routing and has no HTML, CSS or interaction changes. |
+| Pull request checks | Pass | GitHub Actions run `50663772600` completed the site validator and Azure preview deployment successfully. |
+| Pull request preview response | Pass | `GET https://orange-glacier-0d38a4810-1.centralus.4.azurestaticapps.net/.well-known/ard.json` returned `404 Not Found` with Azure's 404 page, not homepage HTML. |
+| Production deployment | Pending | Merge only after all checks pass again on the final PR commit. Verify the live ARD path after the production deployment. |
