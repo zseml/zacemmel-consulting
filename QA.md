@@ -145,3 +145,18 @@ Zac reviewed the homepage draft, clarified the flexible duration and approved th
 ### Flexible consultation preview
 
 **Pass** for `04267b6` in [PR #3](https://github.com/zseml/zacemmel-consulting/pull/3). [Run 50677613623](https://github.com/zseml/zacemmel-consulting/actions/runs/50677613623) passed. All six routes, two scripts, CSS, sitemap and robots returned HTTPS 200 and matched the reviewed files. At 320, 375, 768 and 1440px, Edge passed navigation, focus, contrast, contact access, expanded Services content and layout checks. An empty POST returned 422 with both required field errors. Only Contact mentions the flexible timing. The follow-up updates QA evidence only. Visual and routing changes for this record are Not Applicable. The local validator, diff and syntax checks were repeated.
+
+### Production verification, December 20, 2026
+
+Zac explicitly approved publication after the revised preview. PR #3 at `3df67a2` passed [final preview checks](https://github.com/zseml/zacemmel-consulting/actions/runs/50677939117) and merged as `e967884`. [Production run 50678210950](https://github.com/zseml/zacemmel-consulting/actions/runs/50678210950) passed validation and Azure deployment.
+
+| Check | Result | Evidence |
+|---|---|---|
+| Production files | Pass | At `https://zacemmel.com`, all six HTML routes, styles.css, site.js, contact.js, sitemap.xml and robots.txt returned 200 and matched the approved files after normalizing line endings. Favicon returned 200. The absent ARD resource returned 404. |
+| Owner experience | Pass | Live Edge checks at 320, 375, 768 and 1440px on all five public pages. No horizontal overflow, images loaded, minimum measured text contrast 4.70:1. Keyboard navigation, visible focus, consultation link, Contact fields, all 11 disclosures and legacy question links passed. Only Contact mentions the 15-minute call or up to 50 minutes. |
+| Contact validation | Pass | An empty POST to `/api/contact` returned 422 with name and email errors. No inquiry was created. |
+| HTTPS | Pass | HTTP redirected to the HTTPS apex in one hop. |
+| www redirect | Fail (existing) | `https://www.zacemmel.com/` still returns 200 directly. No DNS or host configuration changed in this release. |
+| Delivery and analytics | Not Tested | No live message sent. Analytics blocked for browser checks. GitHub reported an existing checkout action runtime deprecation warning. |
+
+For the QA-only follow-up, diff, site validation and API syntax checks passed. Visual, interaction and routing changes are Not Applicable because only this record changed.
